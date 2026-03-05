@@ -1,0 +1,1001 @@
+"employee_name","employee_role","employee_email","location_id","division","department_l2","department_l3","employee_id","supervisor_id","annual_salary","monthly_salary_cost"
+Jesse Moore,Cashier / Self-Checkout,Jesse.Moore@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47101,47098,35162.04,2930.17
+Mateo Alvarez,Chief Operating Officer,Mateo.Alvarez@FreshPathHoldings.com,1087,Corporate,"","",2,1,368511.41,30709.28
+Ankit Varma,Senior FP&A Analyst,Ankit.Varma@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Financial Planning & Analysis,15,13,119688.04,9974.00
+Anjali Deshmukh,Director Financial Reporting,Anjali.Deshmukh@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Corporate Accounting,21,5,366655.04,30554.59
+Olivia Carter,Chief Financial Officer,Olivia.Carter@FreshPathHoldings.com,1087,Corporate,"","",3,1,351815.78,29317.98
+Ravi Kulkarni,Staff Accountant,Ravi.Kulkarni@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Corporate Accounting,27,21,85923.49,7160.29
+Rahul Srinivasan,Director Treasury Operations,Rahul.Srinivasan@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Tax & Treasury,31,6,284495.97,23708.00
+Marcus Osei,VP Corporate Strategy,Marcus.Osei@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Financial Planning & Analysis,8,3,297602.02,24800.17
+Divya Ramesh,Senior Investor Relations Analyst,Divya.Ramesh@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Investor Relations,41,40,124942.22,10411.85
+Rebecca Sloan,Director Corporate FP&A,Rebecca.Sloan@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Financial Planning & Analysis,10,4,335994.27,27999.52
+Elena Martinez,Head of Investor Relations,Elena.Martinez@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Financial Planning & Analysis,7,3,207023.63,17251.97
+Aakash Mehta,Director Store Operations FP&A,Aakash.Mehta@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Financial Planning & Analysis,11,4,424040.45,35336.70
+Edward Coleman,Director Technical Accounting,Edward.Coleman@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Corporate Accounting,22,5,355016.64,29584.72
+Emily Watkins,Tax Manager,Emily.Watkins@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Tax & Treasury,32,30,111077.47,9256.46
+Jasmine Lee,FP&A Analyst,Jasmine.Lee@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Financial Planning & Analysis,16,12,72980.42,6081.70
+Caroline Hughes,Manager Capital Planning,Caroline.Hughes@FreshPathHoldings.com,1140,Corporate,Finance & Strategy,Financial Planning & Analysis,12,10,168166.36,14013.86
+Sara Patel,Accounting Manager,Sara.Patel@FreshPathHoldings.com,1140,Corporate,Finance & Strategy,Corporate Accounting,23,22,151592.57,12632.71
+Arjun Menon,Senior Tax Analyst,Arjun.Menon@FreshPathHoldings.com,1140,Corporate,Finance & Strategy,Tax & Treasury,35,32,92836.65,7736.39
+Rohan Chakrabarti,Director Competitive Intelligence,Rohan.Chakrabarti@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,Corporate Strategy,46,8,312191.35,26015.95
+Ananya Kapoor,VP Training & Development,Ananya.Kapoor@FreshPathHoldings.com,3000,Corporate,Human Resources,Training & Development,126,124,277132.31,23094.36
+Aleena Siddiqui,Talent Sourcing Specialist,Aleena.Siddiqui@FreshPathHoldings.com,3000,Corporate,Human Resources,Talent Acquisition,135,125,103657.59,8638.13
+Sachin Rao,Reporting Analyst,Sachin.Rao@FreshPathHoldings.com,3002,Corporate,Finance & Strategy,Financial Planning & Analysis,19,10,94707.78,7892.32
+Meera Kulal,Tax Compliance Analyst,Meera.Kulal@FreshPathHoldings.com,3002,Corporate,Finance & Strategy,Tax & Treasury,38,32,95776.93,7981.41
+Steven Park,Manager Forecasting,Steven.Park@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Financial Planning & Analysis,13,10,159711.82,13309.32
+Harper Jennings,Budget Specialist,Harper.Jennings@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Financial Planning & Analysis,18,10,101531.01,8460.92
+Jason McCarthy,Accounting Manager,Jason.McCarthy@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Corporate Accounting,24,21,125542.11,10461.84
+Dylan Cooper,Accounts Payable Analyst,Dylan.Cooper@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Corporate Accounting,29,21,98347.07,8195.59
+Noah Friedman,Treasury Manager,Noah.Friedman@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Tax & Treasury,33,31,122891.28,10240.94
+Lucas Pereira,Cash Management Analyst,Lucas.Pereira@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Tax & Treasury,37,33,71613.21,5967.77
+Mia Alvarez,Earnings Materials Analyst,Mia.Alvarez@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Investor Relations,43,40,78045.46,6503.79
+Liam O’Donnell,FP&A Analyst,Liam.ODonnell@FreshPathHoldings.com,3004,Corporate,Finance & Strategy,Financial Planning & Analysis,17,13,77145.16,6428.76
+Jacob Rowe,Treasury Operations Specialist,Jacob.Rowe@FreshPathHoldings.com,3004,Corporate,Finance & Strategy,Tax & Treasury,39,31,86737.98,7228.16
+Olivia Masters,Regional In-Store Experience Manager East,Olivia.Masters@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,In-Store Experience - East,372,368,140512.33,11709.36
+Emily Johansson,Director Store Operations East,Emily.Johansson@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Store Operations - East,373,368,361048.16,30087.35
+Michael Grant,Director General Ledger,Michael.Grant@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Corporate Accounting,20,5,326014.68,27167.89
+Neha Kulkarni,Director Due Diligence Office,Neha.Kulkarni@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,M&A Integration Office,56,9,284959.01,23746.58
+Siddharth Rao,Due Diligence Data Specialist,Siddharth.Rao@FreshPathHoldings.com,3000,Corporate,Finance & Strategy,M&A Integration Office,67,56,94204.06,7850.34
+Angela Morgan,Senior Accountant,Angela.Morgan@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Corporate Accounting,26,21,105829.79,8819.15
+Imran Haider,Director Cold Chain Operations,Imran.Haider@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,Cold Chain Operations,74,68,330774.27,27564.52
+Tanvi Kapoor,Inventory Control Specialist,Tanvi.Kapoor@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,National Distribution,82,70,99869.73,8322.48
+Victoria Nguyen,Director Corporate Tax,Victoria.Nguyen@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Tax & Treasury,30,6,425820.14,35485.01
+Aditi Ramesh,Carrier Relations Manager,Aditi.Ramesh@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,Transportation,87,71,139698.97,11641.58
+Lane Hill,Cashier / Self-Checkout,Lane.Hill@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47102,47098,38838.56,3236.55
+Vikram Suresh,Process Integration Specialist,Vikram.Suresh@FreshPathHoldings.com,3002,Corporate,Finance & Strategy,M&A Integration Office,61,55,97848.86,8154.07
+Claire Donovan,Cash Management Analyst,Claire.Donovan@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Tax & Treasury,36,33,78242.95,6520.25
+Hiro Tanaka,Data Exchange Specialist,Hiro.Tanaka@FreshPathHoldings.com,3002,Corporate,Information Technology,Digital Systems Integration,219,177,87649.19,7304.10
+Christopher Vale,IR Communications Manager,Christopher.Vale@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Investor Relations,40,7,113900.05,9491.67
+Samuel Ortiz,Integration Program Manager,Samuel.Ortiz@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,M&A Integration Office,57,55,159518.50,13293.21
+Jonathan Miles,Distribution Analyst,Jonathan.Miles@FreshPathHoldings.com,3005,Corporate,Supply Chain & Operations,National Distribution,83,70,106123.90,8843.66
+Tiffany Zhao,Procurement Analyst,Tiffany.Zhao@FreshPathHoldings.com,3005,Corporate,Supply Chain & Operations,Procurement,91,72,104569.22,8714.10
+Ethan Shah,Manager Strategic Planning,Ethan.Shah@FreshPathHoldings.com,1140,Corporate,Finance & Strategy,Corporate Strategy,49,47,137874.97,11489.58
+Madison Frank,Data Integration Specialist,Madison.Frank@FreshPathHoldings.com,1140,Corporate,Finance & Strategy,M&A Integration Office,62,55,99774.73,8314.56
+Marcus Ellison,Director National Distribution,Marcus.Ellison@FreshPathHoldings.com,1140,Corporate,Supply Chain & Operations,National Distribution,70,68,385305.66,32108.80
+Brandon Price,Distribution Center Manager,Brandon.Price@FreshPathHoldings.com,1140,Corporate,Supply Chain & Operations,National Distribution,79,70,158184.54,13182.04
+Leo Chapman,Fleet Operations Coordinator,Leo.Chapman@FreshPathHoldings.com,1140,Corporate,Supply Chain & Operations,Transportation,86,71,353406.87,29450.57
+Grace Benitez,Senior Strategy Analyst,Grace.Benitez@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,Corporate Strategy,50,48,121432.34,10119.36
+Riley Donovan,Integration Program Manager,Riley.Donovan@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,M&A Integration Office,58,55,166457.95,13871.50
+Emily Zhang,Integration Communications Coordinator,Emily.Zhang@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,M&A Integration Office,64,55,362683.26,30223.60
+Aisha Merchant,Due Diligence Financial Analyst,Aisha.Merchant@FreshPathHoldings.com,3001,Corporate,Finance & Strategy,M&A Integration Office,66,56,88504.77,7375.40
+Sophia Ramos,Director Transportation,Sophia.Ramos@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,Transportation,71,68,413462.22,34455.18
+Harold Mensah,Director Producer Partnerships,Harold.Mensah@FreshPathHoldings.com,3001,Corporate,Producer & Community Programs,Producer Partnerships,76,69,419668.21,34972.35
+Ahmed El-Sayed,Senior Strategy Analyst,Ahmed.ElSayed@FreshPathHoldings.com,3004,Corporate,Finance & Strategy,Corporate Strategy,51,49,112179.56,9348.30
+Elise Navarro,Director Community Advocate Program,Elise.Navarro@FreshPathHoldings.com,3004,Corporate,Producer & Community Programs,Locales Community Advocate Program,75,69,359518.90,29959.91
+Evan Brooks,Transportation Analyst,Evan.Brooks@FreshPathHoldings.com,3004,Corporate,Supply Chain & Operations,Transportation,88,71,108722.90,9060.24
+Shruti Jain,Strategic Sourcing Coordinator,Shruti.Jain@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,Procurement,93,72,408007.65,34000.64
+Amelia Foster,Director Strategic Initiatives,Amelia.Foster@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Corporate Strategy,45,8,417897.64,34824.80
+Rajeev Banerjee,Replenishment Specialist,Rajeev.Banerjee@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,Inventory Management,98,73,71313.02,5942.75
+Karthik Raman,Refrigeration Systems Specialist,Karthik.Raman@FreshPathHoldings.com,3000,Corporate,Supply Chain & Operations,Cold Chain Operations,100,74,88714.38,7392.87
+Aashna Pillai,Field Outreach Specialist,Aashna.Pillai@FreshPathHoldings.com,3000,Corporate,Producer & Community Programs,Locales Community Advocate Program,107,75,95864.85,7988.74
+Sienna Brooks,Business Analyst,Sienna.Brooks@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,Corporate Strategy,52,48,103201.31,8600.11
+Sameer Ahmed,Producer Data Analyst,Sameer.Ahmed@FreshPathHoldings.com,3000,Corporate,Producer & Community Programs,Producer Partnerships,112,76,104097.56,8674.80
+Hannah Whitaker,PMO Analyst Integration,Hannah.Whitaker@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,M&A Integration Office,60,58,91936.04,7661.34
+Saanvi Kapoor,Co-op Operations Analyst,Saanvi.Kapoor@FreshPathHoldings.com,3000,Corporate,Producer & Community Programs,Co-op Support,115,77,77892.56,6491.05
+Jordan Patel,Senior Due Diligence Analyst,Jordan.Patel@FreshPathHoldings.com,1087,Corporate,Finance & Strategy,M&A Integration Office,65,56,102690.21,8557.52
+Arvind Rao,Grant Compliance Specialist,Arvind.Rao@FreshPathHoldings.com,3000,Corporate,Producer & Community Programs,Community Development Fund Governance,120,78,81277.18,6773.10
+Logan West,SVP Supply Chain & Operations,Logan.West@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,"",68,2,253085.90,21090.49
+Claire Whitman,Temperature Monitoring Coordinator,Claire.Whitman@FreshPathHoldings.com,3005,Corporate,Supply Chain & Operations,Cold Chain Operations,101,74,288786.57,24065.55
+Diego Navarro,Co-op Program Manager,Diego.Navarro@FreshPathHoldings.com,3005,Corporate,Producer & Community Programs,Co-op Support,114,77,158761.58,13230.13
+Gregory Shaw,VP Talent Acquisition,Gregory.Shaw@FreshPathHoldings.com,3005,Corporate,Human Resources,Talent Acquisition,125,124,213260.40,17771.70
+Evan Wheeler,Senior Recruiter,Evan.Wheeler@FreshPathHoldings.com,3005,Corporate,Human Resources,Talent Acquisition,132,125,79335.85,6611.32
+Karen McIntyre,Director Inventory Management,Karen.McIntyre@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,Inventory Management,73,68,357073.00,29756.08
+Jenna Park,Demand Planner,Jenna.Park@FreshPathHoldings.com,1140,Corporate,Supply Chain & Operations,Inventory Management,95,73,75513.63,6292.80
+Hannah McBride,Field Producer Engagement Lead,Hannah.McBride@FreshPathHoldings.com,1140,Corporate,Producer & Community Programs,Producer Partnerships,113,76,74090.26,6174.19
+Mariah Jefferson,VP Employee Experience,Mariah.Jefferson@FreshPathHoldings.com,1140,Corporate,Human Resources,Employee Experience,129,124,278986.46,23248.87
+Marcus Yates,Campus Programs Lead,Marcus.Yates@FreshPathHoldings.com,1140,Corporate,Human Resources,Talent Acquisition,134,125,70458.66,5871.56
+Wyatt Robinson,Logistics Coordinator,Wyatt.Robinson@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,National Distribution,81,70,299226.96,24935.58
+Mariah Singh,Route Optimization Specialist,Mariah.Singh@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,Transportation,85,71,76253.26,6354.44
+Anwar Suleiman,Category Buyer,Anwar.Suleiman@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,Procurement,90,72,73111.01,6092.58
+Lucas Fernandes,Inventory Optimization Analyst,Lucas.Fernandes@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,Inventory Management,96,73,85875.58,7156.30
+Diego Alvarez,Cold Chain Logistics Analyst,Diego.Alvarez@FreshPathHoldings.com,3001,Corporate,Supply Chain & Operations,Cold Chain Operations,102,74,99741.77,8311.81
+Thabo Ndlovu,Producer Relations Specialist,Thabo.Ndlovu@FreshPathHoldings.com,3001,Corporate,Producer & Community Programs,Producer Partnerships,110,76,85525.32,7127.11
+Hudson Lee,Quality & Standards Specialist,Hudson.Lee@FreshPathHoldings.com,3001,Corporate,Producer & Community Programs,Co-op Support,117,77,76830.41,6402.53
+Keon Mitchell,Community Funding Coordinator,Keon.Mitchell@FreshPathHoldings.com,3001,Corporate,Producer & Community Programs,Community Development Fund Governance,122,78,318562.31,26546.86
+Naomi Hollis,Cycle Count Coordinator,Naomi.Hollis@FreshPathHoldings.com,3004,Corporate,Supply Chain & Operations,Inventory Management,97,73,377835.17,31486.26
+Madeline Cortez,Community Advocate Program Manager,Madeline.Cortez@FreshPathHoldings.com,3004,Corporate,Producer & Community Programs,Locales Community Advocate Program,104,75,135406.33,11283.86
+Chloe Watkins,Field Co-op Coordinator,Chloe.Watkins@FreshPathHoldings.com,3004,Corporate,Producer & Community Programs,Co-op Support,116,77,367537.68,30628.14
+Carson Reed,Interview Scheduling Coordinator,Carson.Reed@FreshPathHoldings.com,3004,Corporate,Human Resources,Talent Acquisition,136,125,309015.16,25751.26
+Divya Mahajan,Manager Leadership Training,Divya.Mahajan@FreshPathHoldings.com,3000,Corporate,Human Resources,Training & Development,140,126,149774.38,12481.20
+Harshit Verma,Labor Compliance Specialist,Harshit.Verma@FreshPathHoldings.com,3000,Corporate,Human Resources,Labor Relations,150,127,80317.58,6693.13
+Nicole Vazquez,Assistant DC Manager,Nicole.Vazquez@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,National Distribution,80,70,139490.85,11624.24
+Anushka Iyer,Compensation Analyst,Anushka.Iyer@FreshPathHoldings.com,3000,Corporate,Human Resources,Compensation & Benefits,161,128,109021.09,9085.09
+Ravi Sundaram,EX Data Insights Analyst,Ravi.Sundaram@FreshPathHoldings.com,3000,Corporate,Human Resources,Employee Experience,167,129,83329.67,6944.14
+Charlotte Pierce,Sr Procurement Manager,Charlotte.Pierce@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,Procurement,89,72,145702.78,12141.90
+Karthik Narayanan,VP Manufacturing OT Support,Karthik.Narayanan@FreshPathHoldings.com,3000,Corporate,Information Technology,Manufacturing OT Support,176,172,209019.57,17418.30
+Alec Thornton,Inventory Planning Manager,Alec.Thornton@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,Inventory Management,94,73,146360.90,12196.74
+Nikhil Sharma,Security Analyst,Nikhil.Sharma@FreshPathHoldings.com,3000,Corporate,Information Technology,Infrastructure & Security,181,173,73585.27,6132.11
+Hannah Weiss,Cold Chain Program Administrator,Hannah.Weiss@FreshPathHoldings.com,1087,Corporate,Supply Chain & Operations,Cold Chain Operations,103,74,88777.06,7398.09
+Yuri Takahashi,TA Data Analyst,Yuri.Takahashi@FreshPathHoldings.com,3002,Corporate,Human Resources,Talent Acquisition,137,125,98626.51,8218.88
+Connor Fields,Corporate Trainer,Connor.Fields@FreshPathHoldings.com,3005,Corporate,Human Resources,Training & Development,141,126,83644.79,6970.40
+Leo Franco,HR Policy Analyst,Leo.Franco@FreshPathHoldings.com,3005,Corporate,Human Resources,Labor Relations,153,127,98164.17,8180.35
+Oliver Hart,Recognition Program Lead,Oliver.Hart@FreshPathHoldings.com,3005,Corporate,Human Resources,Employee Experience,169,129,66247.82,5520.65
+Lydia Mensah,VP Infrastructure & Security,Lydia.Mensah@FreshPathHoldings.com,3005,Corporate,Information Technology,Infrastructure & Security,173,172,285837.34,23819.78
+Jason Ruiz,Systems Administrator,Jason.Ruiz@FreshPathHoldings.com,3005,Corporate,Information Technology,Infrastructure & Security,180,173,88705.07,7392.09
+Heather Collins,Employee Development Specialist,Heather.Collins@FreshPathHoldings.com,1140,Corporate,Human Resources,Training & Development,145,126,89961.45,7496.79
+Tamara Johnson,Employee Relations Advisor,Tamara.Johnson@FreshPathHoldings.com,1140,Corporate,Human Resources,Labor Relations,152,127,87946.05,7328.84
+Joshua Daniels,Retirement Plans Analyst,Joshua.Daniels@FreshPathHoldings.com,1140,Corporate,Human Resources,Compensation & Benefits,160,128,93333.32,7777.78
+Janelle Porter,Culture & Inclusion Specialist,Janelle.Porter@FreshPathHoldings.com,1140,Corporate,Human Resources,Employee Experience,170,129,91535.37,7627.95
+Abby Coleman,Cloud Infrastructure Engineer,Abby.Coleman@FreshPathHoldings.com,1140,Corporate,Information Technology,Infrastructure & Security,182,173,78371.51,6530.96
+Lina Zhang,Compliance Training Analyst,Lina.Zhang@FreshPathHoldings.com,3002,Corporate,Human Resources,Training & Development,147,126,70148.79,5845.73
+Kavita Rao,HR Audit & Contract Analyst,Kavita.Rao@FreshPathHoldings.com,3002,Corporate,Human Resources,Labor Relations,154,127,79660.25,6638.35
+Robert Castillo,VP Labor Relations,Robert.Castillo@FreshPathHoldings.com,3001,Corporate,Human Resources,Labor Relations,127,124,250972.32,20914.36
+Farah Amin,Recruitment Strategy Manager,Farah.Amin@FreshPathHoldings.com,3001,Corporate,Human Resources,Talent Acquisition,131,125,132797.60,11066.47
+Carmen Alvarez,Diversity Recruiting Specialist,Carmen.Alvarez@FreshPathHoldings.com,3001,Corporate,Human Resources,Talent Acquisition,138,125,87939.41,7328.28
+Grant Holloway,Learning Technology Analyst,Grant.Holloway@FreshPathHoldings.com,3001,Corporate,Human Resources,Training & Development,143,126,109225.93,9102.16
+Morgan Moore,Cashier / Self-Checkout,Morgan.Moore@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47103,47098,36260.58,3021.72
+Harper Flynn,Health & Wellness Program Coordinator,Harper.Flynn@FreshPathHoldings.com,3001,Corporate,Human Resources,Compensation & Benefits,162,128,302697.64,25224.80
+Nisha Ramanathan,Training Coordinator,Nisha.Ramanathan@FreshPathHoldings.com,3004,Corporate,Human Resources,Training & Development,144,126,288152.81,24012.73
+Riley Cooper,Dispute Resolution Specialist,Riley.Cooper@FreshPathHoldings.com,3004,Corporate,Human Resources,Labor Relations,155,127,101016.38,8418.03
+Elijah Moreno,Leave & Accommodation Specialist,Elijah.Moreno@FreshPathHoldings.com,3004,Corporate,Human Resources,Compensation & Benefits,163,128,92827.33,7735.61
+Sophia McKinney,Employee Events Coordinator,Sophia.McKinney@FreshPathHoldings.com,3004,Corporate,Human Resources,Employee Experience,168,129,409319.82,34109.98
+Vanessa Rowe,Advocate Program Analyst,Vanessa.Rowe@FreshPathHoldings.com,1087,Corporate,Producer & Community Programs,Locales Community Advocate Program,106,75,75994.51,6332.88
+Samar Desai,ERP Systems Manager,Samar.Desai@FreshPathHoldings.com,3000,Corporate,Information Technology,Corporate Systems,188,174,144309.73,12025.81
+Rachel Lindt,Senior Producer Partnerships Manager,Rachel.Lindt@FreshPathHoldings.com,1087,Corporate,Producer & Community Programs,Producer Partnerships,109,76,123683.71,10306.98
+Anika Chopra,SCADA Engineer,Anika.Chopra@FreshPathHoldings.com,3000,Corporate,Information Technology,Manufacturing OT Support,206,176,70461.04,5871.75
+Bianca Carson,Community Fund Governance Manager,Bianca.Carson@FreshPathHoldings.com,1087,Corporate,Producer & Community Programs,Community Development Fund Governance,119,78,117820.44,9818.37
+Aarav Bhatia,API Integration Engineer,Aarav.Bhatia@FreshPathHoldings.com,3000,Corporate,Information Technology,Digital Systems Integration,215,177,82370.72,6864.23
+Anjali Rao,VP Contracts & Vendor Agreements,Anjali.Rao@FreshPathHoldings.com,3000,Corporate,Legal, Risk & Compliance,225,223,211687.88,17640.66
+Zander Yu,Network Operations Analyst,Zander.Yu@FreshPathHoldings.com,3002,Corporate,Information Technology,Infrastructure & Security,185,173,109434.34,9119.53
+Charlotte Mendoza,Chief Human Resources Officer,Charlotte.Mendoza@FreshPathHoldings.com,1087,Corporate,Human Resources,"",124,1,332467.55,27705.63
+Taylor Grimes,Director Talent Acquisition Operations,Taylor.Grimes@FreshPathHoldings.com,1087,Corporate,Human Resources,Talent Acquisition,130,125,313843.99,26153.67
+Kunal Mehta,Network Field Engineer,Kunal.Mehta@FreshPathHoldings.com,3002,Corporate,Information Technology,Retail & Store IT Support,203,175,93508.13,7792.34
+Mehul Deshpande,Controls Integration Engineer,Mehul.Deshpande@FreshPathHoldings.com,3002,Corporate,Information Technology,Manufacturing OT Support,210,176,72561.74,6046.81
+Aidan Brooks,Director Learning Programs,Aidan.Brooks@FreshPathHoldings.com,1087,Corporate,Human Resources,Training & Development,139,126,426613.80,35551.15
+Fiona McAllister,Director Enterprise Applications,Fiona.McAllister@FreshPathHoldings.com,3005,Corporate,Information Technology,Corporate Systems,187,174,443454.95,36954.58
+Riley Summers,Field Support Technician,Riley.Summers@FreshPathHoldings.com,3005,Corporate,Information Technology,Retail & Store IT Support,199,175,67402.42,5616.87
+Jocelyn Ward,Plant Connectivity Coordinator,Jocelyn.Ward@FreshPathHoldings.com,3005,Corporate,Information Technology,Manufacturing OT Support,211,176,356516.20,29709.68
+Lena Crawford,Digital QA Engineer,Lena.Crawford@FreshPathHoldings.com,3005,Corporate,Information Technology,Digital Systems Integration,220,177,70885.38,5907.12
+Michael Thornton,VP Corporate Legal Counsel,Michael.Thornton@FreshPathHoldings.com,3005,Corporate,Legal, Risk & Compliance,224,223,264071.02,22005.92
+Noah Clarke,Store Technology Specialist,Noah.Clarke@FreshPathHoldings.com,1140,Corporate,Information Technology,Retail & Store IT Support,198,175,80802.34,6733.53
+Victor Han,Director OT Systems Engineering,Victor.Han@FreshPathHoldings.com,1140,Corporate,Information Technology,Manufacturing OT Support,205,176,315162.31,26263.53
+Calvin Brooks,Enterprise Integration Analyst,Calvin.Brooks@FreshPathHoldings.com,1140,Corporate,Information Technology,Digital Systems Integration,217,177,96160.92,8013.41
+Benjamin Carter,VP Regulatory Affairs,Benjamin.Carter@FreshPathHoldings.com,1140,Corporate,Legal, Risk & Compliance,226,223,241621.70,20135.14
+Rafael Moreno,HRIS Analyst,Rafael.Moreno@FreshPathHoldings.com,3001,Corporate,Information Technology,Corporate Systems,190,174,77186.37,6432.20
+Jacob Adler,Mobile Device Management Specialist,Jacob.Adler@FreshPathHoldings.com,3001,Corporate,Information Technology,Retail & Store IT Support,201,175,97564.36,8130.36
+Ethan Cross,OT Support Technician,Ethan.Cross@FreshPathHoldings.com,3001,Corporate,Information Technology,Manufacturing OT Support,209,176,76952.17,6412.68
+Daniela Ruiz,Cloud Integration Analyst,Daniela.Ruiz@FreshPathHoldings.com,3001,Corporate,Information Technology,Digital Systems Integration,222,177,74699.04,6224.92
+Sarah Vance,Endpoint Security Technician,Sarah.Vance@FreshPathHoldings.com,3004,Corporate,Information Technology,Infrastructure & Security,184,173,83570.00,6964.17
+Jared Collins,Application Support Analyst,Jared.Collins@FreshPathHoldings.com,3004,Corporate,Information Technology,Corporate Systems,195,174,96940.67,8078.39
+Bryan Ortega,Hardware Deployment Coordinator,Bryan.Ortega@FreshPathHoldings.com,3004,Corporate,Information Technology,Retail & Store IT Support,202,175,299551.86,24962.66
+Andres Vega,OT Compliance Analyst,Andres.Vega@FreshPathHoldings.com,3004,Corporate,Information Technology,Manufacturing OT Support,212,176,97792.83,8149.40
+Samuel Porter,Integration Project Manager,Samuel.Porter@FreshPathHoldings.com,3004,Corporate,Information Technology,Digital Systems Integration,221,177,136492.84,11374.40
+Naveen Raghav,Compliance Counsel,Naveen.Raghav@FreshPathHoldings.com,3000,Corporate,Legal, Risk & Compliance,232,224,88349.54,7362.46
+Sergio Morales,Instructional Designer,Sergio.Morales@FreshPathHoldings.com,1087,Corporate,Human Resources,Training & Development,146,126,64248.34,5354.03
+Omar Abdulrahman,Vendor Compliance Analyst,Omar.Abdulrahman@FreshPathHoldings.com,3000,Corporate,Legal, Risk & Compliance,238,225,95713.34,7976.11
+Sam Young,Front-End Lead,Sam.Young@FreshPathFoods.com,1759,Store Operations,Front-End,"",29948,29946,78920.37,6576.70
+Corey Perez,Cashier / Self-Checkout,Corey.Perez@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47104,47098,49183.00,4098.58
+Meera Sankar,Environmental Compliance Analyst,Meera.Sankar@FreshPathHoldings.com,3000,Corporate,Legal, Risk & Compliance,254,227,106059.43,8838.29
+Kayla Benson,Director Employee Experience,Kayla.Benson@FreshPathHoldings.com,1087,Corporate,Human Resources,Employee Experience,164,129,325965.15,27163.76
+Vikram Das,Intranet Content Manager,Vikram.Das@FreshPathHoldings.com,3000,Corporate,Corporate Comms & Brand,Internal Messaging,268,261,158212.51,13184.38
+Adrian Walters,Chief Technology Officer,Adrian.Walters@FreshPathHoldings.com,1087,Corporate,Information Technology,"",172,1,449252.71,37437.73
+Jin Park,Contract Lifecycle Coordinator,Jin.Park@FreshPathHoldings.com,3002,Corporate,Legal, Risk & Compliance,241,225,322952.71,26912.73
+Marcus Lin,Director Network Infrastructure,Marcus.Lin@FreshPathHoldings.com,1087,Corporate,Information Technology,Infrastructure & Security,178,173,354252.12,29521.01
+Bryce Thompson,Disaster Recovery Analyst,Bryce.Thompson@FreshPathHoldings.com,1087,Corporate,Information Technology,Infrastructure & Security,186,173,90807.23,7567.27
+Anjali Sen,Regulatory Reporting Analyst,Anjali.Sen@FreshPathHoldings.com,3002,Corporate,Legal, Risk & Compliance,250,226,81797.25,6816.44
+Lucia Peña,Associate Counsel,Lucia.Pena@FreshPathHoldings.com,3005,Corporate,Legal, Risk & Compliance,230,224,35228.97,2935.75
+William McCarthy,Government Affairs Liaison,William.McCarthy@FreshPathHoldings.com,3005,Corporate,Legal, Risk & Compliance,251,226,68458.11,5704.84
+Grace Ito,Field Safety Coordinator,Grace.Ito@FreshPathHoldings.com,3005,Corporate,Legal, Risk & Compliance,256,227,355411.95,29617.66
+James Han,Director Internal Messaging,James.Han@FreshPathHoldings.com,3005,Corporate,Corporate Comms & Brand,Internal Messaging,261,260,309087.42,25757.28
+Michelle Grant,Change Communications Coordinator,Michelle.Grant@FreshPathHoldings.com,3005,Corporate,Corporate Comms & Brand,Internal Messaging,269,261,428453.24,35704.44
+Khalid Mansour,Press Release Writer,Khalid.Mansour@FreshPathHoldings.com,3005,Corporate,Corporate Comms & Brand,Press Relations,276,262,81147.33,6762.28
+Emily Vargas,Corporate Paralegal,Emily.Vargas@FreshPathHoldings.com,1140,Corporate,Legal, Risk & Compliance,233,224,62556.01,5213.00
+Eric Ruiz,Labeling & Compliance Specialist,Eric.Ruiz@FreshPathHoldings.com,1140,Corporate,Legal, Risk & Compliance,249,226,96146.26,8012.19
+Chad Holloway,Health & Safety Manager,Chad.Holloway@FreshPathHoldings.com,1140,Corporate,Legal, Risk & Compliance,253,227,167373.27,13947.77
+Bryce Townsend,Director Brand Standards,Bryce.Townsend@FreshPathHoldings.com,1140,Corporate,Corporate Comms & Brand,Brand Standards,263,260,280513.55,23376.13
+Emily Becker,Communications Project Assistant,Emily.Becker@FreshPathHoldings.com,1140,Corporate,Corporate Comms & Brand,Internal Messaging,271,261,67437.97,5619.83
+Arjun Pillai,Environmental Risk Technician,Arjun.Pillai@FreshPathHoldings.com,3002,Corporate,Legal, Risk & Compliance,259,227,87833.74,7319.48
+Nikhil Prasad,Internal Comms Data Analyst,Nikhil.Prasad@FreshPathHoldings.com,3002,Corporate,Corporate Comms & Brand,Internal Messaging,272,261,107285.36,8940.45
+Isaac Roth,Engagement Programs Manager,Isaac.Roth@FreshPathHoldings.com,3001,Corporate,Human Resources,Employee Experience,165,129,153235.19,12769.60
+Savannah Brooks,VP Digital Systems Integration,Savannah.Brooks@FreshPathHoldings.com,3001,Corporate,Information Technology,Digital Systems Integration,177,172,209148.30,17429.02
+Jordan Matthews,Corporate Counsel,Jordan.Matthews@FreshPathHoldings.com,3001,Corporate,Legal, Risk & Compliance,229,224,75416.28,6284.69
+Samuel Ortiz,Legal Research Specialist,Samuel.Ortiz@FreshPathHoldings.com,3001,Corporate,Legal, Risk & Compliance,234,224,79263.32,6605.28
+Kara Flynn,Senior Contract Specialist,Kara.Flynn@FreshPathHoldings.com,3001,Corporate,Legal, Risk & Compliance,237,225,97248.72,8104.06
+Haruto Saito,Regulatory Compliance Specialist,Haruto.Saito@FreshPathHoldings.com,3001,Corporate,Legal, Risk & Compliance,245,226,102412.13,8534.34
+Melissa Hsu,Case Management Coordinator,Melissa.Hsu@FreshPathHoldings.com,3004,Corporate,Legal, Risk & Compliance,235,224,302956.48,25246.37
+Haley Foster,Document Control Specialist,Haley.Foster@FreshPathHoldings.com,3004,Corporate,Legal, Risk & Compliance,242,225,88746.07,7395.51
+Brooke Stevens,Regulatory Monitoring Coordinator,Brooke.Stevens@FreshPathHoldings.com,3004,Corporate,Legal, Risk & Compliance,248,226,439558.30,36629.86
+Isabella Romano,Sustainability Compliance Advisor,Isabella.Romano@FreshPathHoldings.com,3004,Corporate,Legal, Risk & Compliance,258,227,65574.96,5464.58
+Anushka Mehta,Graphic Designer,Anushka.Mehta@FreshPathHoldings.com,3000,Corporate,Corporate Comms & Brand,Brand Standards,284,263,89828.64,7485.72
+Chloe Everett,Business Systems Analyst,Chloe.Everett@FreshPathHoldings.com,1087,Corporate,Information Technology,Corporate Systems,189,174,92224.69,7685.39
+Chen Wei,Emergency Response Coordinator,Chen.Wei@FreshPathHoldings.com,3000,Corporate,Corporate Comms & Brand,Crisis Comms,291,264,308924.27,25743.69
+Emily Foster,Enterprise Solutions Architect,Emily.Foster@FreshPathHoldings.com,1087,Corporate,Information Technology,Corporate Systems,194,174,69483.15,5790.26
+Priya Nandakumar,Insights Analyst,Priya.Nandakumar@FreshPathHoldings.com,3000,Community Markets Division,Market Analytics & Performance,Sales Analysis,318,298,86979.71,7248.31
+Tatiana Perez,Store Systems Analyst,Tatiana.Perez@FreshPathHoldings.com,1087,Corporate,Information Technology,Retail & Store IT Support,200,175,82372.97,6864.41
+Ayesha Rathod,Producer Program Analyst,Ayesha.Rathod@FreshPathHoldings.com,3000,Community Markets Division,Locales Community Ops,Producer Partnerships Team,331,299,81225.42,6768.78
+Haruto Ishikawa,Interview & Briefing Coordinator,Haruto.Ishikawa@FreshPathHoldings.com,3002,Corporate,Corporate Comms & Brand,Press Relations,278,262,445279.05,37106.59
+Sarah Yoon,Brand Style Guide Editor,Sarah.Yoon@FreshPathHoldings.com,3002,Corporate,Corporate Comms & Brand,Brand Standards,288,263,81999.84,6833.32
+Max Whitaker,Automation Controls Specialist,Max.Whitaker@FreshPathHoldings.com,1087,Corporate,Information Technology,Manufacturing OT Support,207,176,70016.41,5834.70
+Casey Walker,Cashier,Casey.Walker@FreshPathFoods.com,1778,Store Operations,Front-End,Cashiers,30629,30625,43942.74,3661.90
+Avery Jones,Cashier / Self-Checkout,Avery.Jones@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47105,47098,41359.03,3446.59
+Elena Kovacs,Industrial Network Engineer,Elena.Kovacs@FreshPathHoldings.com,1087,Corporate,Information Technology,Manufacturing OT Support,213,176,81517.36,6793.11
+Linda Chen,VP Compensation & Benefits,Linda.Chen@FreshPathHoldings.com,3006,Corporate,Human Resources,Compensation & Benefits,128,124,218552.60,18212.72
+Sienna Clarke,Crisis Monitoring Analyst,Sienna.Clarke@FreshPathHoldings.com,3005,Corporate,Corporate Comms & Brand,Crisis Comms,294,264,98504.06,8208.67
+Reggie Harmon,VP Retail Operations,Reggie.Harmon@FreshPathHoldings.com,3005,Community Markets Division,Retail Operations,"",297,296,268803.05,22400.25
+Julia Stevens,Strategy Research Analyst,Julia.Stevens@FreshPathHoldings.com,3005,Community Markets Division,Market Analytics & Performance,Market Strategy,320,298,82772.68,6897.72
+Annie Delgado,Sales Systems Coordinator,Annie.Delgado@FreshPathHoldings.com,3005,Community Markets Division,Market Analytics & Performance,Sales Analysis,327,298,322874.41,26906.20
+Sofia Renteria,Assistant General Manager,Sofia.Renteria@FreshPathHoldings.com,3005,Community Markets Division,Locales Community Ops,Locales General Manager,329,299,167355.13,13946.26
+Ruby Delgado,Public Affairs Coordinator,Ruby.Delgado@FreshPathHoldings.com,1140,Corporate,Corporate Comms & Brand,Press Relations,277,262,436960.92,36413.41
+Leo Garrison,Brand Standards Auditor,Leo.Garrison@FreshPathHoldings.com,1140,Corporate,Corporate Comms & Brand,Brand Standards,285,263,73719.50,6143.29
+Ibrahim Hassan,Incident Communications Analyst,Ibrahim.Hassan@FreshPathHoldings.com,1140,Corporate,Corporate Comms & Brand,Crisis Comms,293,264,103847.75,8653.98
+Carter Linwood,VP Locales Community Ops,Carter.Linwood@FreshPathHoldings.com,1140,Community Markets Division,Locales Community Ops,"",299,296,245232.35,20436.03
+Chris Meacham,Producer Liaison,Chris.Meacham@FreshPathHoldings.com,1140,Community Markets Division,Locales Community Ops,Producer Partnerships Team,332,299,66270.52,5522.54
+Samir Gupta,Lease Compliance Coordinator,Samir.Gupta@FreshPathHoldings.com,3002,Community Markets Division,Market Analytics & Performance,Site Location & Leasing,323,298,352489.03,29374.09
+Olivia Pinto,Manager Cybersecurity Operations,Olivia.Pinto@FreshPathHoldings.com,3001,Corporate,Information Technology,Infrastructure & Security,179,173,142245.02,11853.75
+Darius King,Environmental Reporting Analyst,Darius.King@FreshPathHoldings.com,3001,Corporate,Legal, Risk & Compliance,257,227,70900.17,5908.35
+Neha Banerjee,Director Crisis Communications,Neha.Banerjee@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Crisis Comms,264,260,355499.21,29624.93
+Gabriel Alvarez,On-the-Record Spokesperson,Gabriel.Alvarez@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Press Relations,280,262,83440.69,6953.39
+Kaylee Morton,Brand Compliance Analyst,Kaylee.Morton@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Brand Standards,283,263,97201.84,8100.15
+Aaliyah Ford,Risk Comms Analyst,Aaliyah.Ford@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Crisis Comms,290,264,95406.28,7950.52
+Sanjay Pradhan,VP Retail Supply Chain,Sanjay.Pradhan@FreshPathHoldings.com,3001,Community Markets Division,Retail Supply Chain,"",300,296,290955.54,24246.30
+Tania Brooks,Reputation Research Analyst,Tania.Brooks@FreshPathHoldings.com,3004,Corporate,Corporate Comms & Brand,Press Relations,279,262,92281.90,7690.16
+Tyrese Coleman,Store Brand Compliance Specialist,Tyrese.Coleman@FreshPathHoldings.com,3004,Corporate,Corporate Comms & Brand,Brand Standards,287,263,101493.95,8457.83
+Madison Kent,Sales Data Visualization Specialist,Madison.Kent@FreshPathHoldings.com,3004,Community Markets Division,Market Analytics & Performance,Sales Analysis,324,298,91653.42,7637.78
+Harish Nair,Seasonal Merchandising Manager,Harish.Nair@FreshPathHoldings.com,3000,Community Markets Division,Merchandising & Category Management,General Merchandise & Seasonal,361,301,129433.73,10786.14
+Mina Al-Hassan,Systems Integration Coordinator,Mina.AlHassan@FreshPathHoldings.com,1087,Corporate,Information Technology,Digital Systems Integration,218,177,303162.60,25263.55
+Elena Vasquez,General Counsel,Elena.Vasquez@FreshPathHoldings.com,1087,Corporate,Legal, Risk & Compliance,223,1,86626.89,7218.91
+Karthik Raman,Producer Data Technician,Karthik.Raman@FreshPathHoldings.com,3002,Community Markets Division,Locales Community Ops,Producer Partnerships Team,338,299,78830.50,6569.21
+Rachel Kim,Senior Corporate Counsel,Rachel.Kim@FreshPathHoldings.com,1087,Corporate,Legal, Risk & Compliance,228,224,86343.46,7195.29
+Alexander Cho,Director Contract Management,Alexander.Cho@FreshPathHoldings.com,1087,Corporate,Legal, Risk & Compliance,236,225,394612.66,32884.39
+Dev Patel,Private Label Sourcing Analyst,Dev.Patel@FreshPathHoldings.com,3002,Community Markets Division,Merchandising & Category Management,Private Label Grocery,355,301,102170.45,8514.20
+Amy Whittaker,Director Regulatory Strategy,Amy.Whittaker@FreshPathHoldings.com,1087,Corporate,Legal, Risk & Compliance,244,226,392056.44,32671.37
+Aarav Singh,Price Modeling Specialist,Aarav.Singh@FreshPathHoldings.com,3002,Community Markets Division,Merchandising & Category Management,Pricing & Promotions,365,301,85922.19,7160.18
+Sabrina Dalton,Director Environmental Compliance,Sabrina.Dalton@FreshPathHoldings.com,1087,Corporate,Legal, Risk & Compliance,252,227,367317.68,30609.81
+Jacob Stout,Advocate Outreach Coordinator,Jacob.Stout@FreshPathHoldings.com,3005,Community Markets Division,Locales Community Ops,Community Advocates Program,336,299,416517.74,34709.81
+Yosef Klein,Inventory Systems Technician,Yosef.Klein@FreshPathHoldings.com,3005,Community Markets Division,Retail Supply Chain,Inventory Planning,344,300,74946.01,6245.50
+Heather Yates,Grocery Category Manager,Heather.Yates@FreshPathHoldings.com,3005,Community Markets Division,Merchandising & Category Management,Private Label Grocery,356,301,115741.41,9645.12
+Dennis Howard,Director Pricing & Promotions,Dennis.Howard@FreshPathHoldings.com,3005,Community Markets Division,Merchandising & Category Management,Pricing & Promotions,363,301,435479.35,36289.95
+Caroline Whitfield,Chief Communications Officer,Caroline.Whitfield@FreshPathHoldings.com,1087,Corporate,Corporate Comms & Brand,"",260,1,295476.17,24623.01
+Devin Lopez,Backroom Associate,Devin.Lopez@FreshPathFoods.com,1524,Store Operations,Center Store,Backroom,21087,21076,44723.14,3726.93
+Rowan Davis,Cashier / Self-Checkout,Rowan.Davis@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47106,47098,39729.04,3310.75
+Alex Garcia,Cashier / Self-Checkout,Alex.Garcia@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47107,47098,37506.31,3125.53
+Alejandro Ruiz,Distribution Planner,Alejandro.Ruiz@FreshPathHoldings.com,1140,Community Markets Division,Retail Supply Chain,Store Distribution,346,300,76224.78,6352.06
+Andres Molina,Fresh Sourcing Specialist,Andres.Molina@FreshPathHoldings.com,1140,Community Markets Division,Merchandising & Category Management,Perishables & Fresh,359,301,72683.75,6056.98
+Jordan Faulkner,GM Inventory Planner,Jordan.Faulkner@FreshPathHoldings.com,1140,Community Markets Division,Merchandising & Category Management,General Merchandise & Seasonal,367,301,83748.23,6979.02
+Isaac Monroe,Regional Co-op Coordinator,Isaac.Monroe@FreshPathHoldings.com,3001,Community Markets Division,Locales Community Ops,Co-ops Coordination Liaisons,340,299,411245.40,34270.45
+Aria Patel,Inventory Analyst,Aria.Patel@FreshPathHoldings.com,3001,Community Markets Division,Retail Supply Chain,Inventory Planning,343,300,103128.51,8594.04
+Leila Ghani,Fleet Data Coordinator,Leila.Ghani@FreshPathHoldings.com,3001,Community Markets Division,Retail Supply Chain,Regional Fleet Ops,352,300,308990.17,25749.18
+Kiara Johnson,Fresh Category Analyst,Kiara.Johnson@FreshPathHoldings.com,3001,Community Markets Division,Merchandising & Category Management,Perishables & Fresh,358,301,105896.76,8824.73
+Casey Wells,Promotions Coordinator,Casey.Wells@FreshPathHoldings.com,3001,Community Markets Division,Merchandising & Category Management,Pricing & Promotions,366,301,391544.84,32628.74
+Luke Adams,District Operations Director East,Luke.Adams@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Regional VPs - East,370,368,429915.32,35826.28
+Keira Thompson,Distribution Operations Coordinator,Keira.Thompson@FreshPathHoldings.com,3004,Community Markets Division,Retail Supply Chain,Store Distribution,347,300,372145.67,31012.14
+Talia Brooks,Director General Merchandise,Talia.Brooks@FreshPathHoldings.com,3004,Community Markets Division,Merchandising & Category Management,General Merchandise & Seasonal,360,301,436236.51,36353.04
+Howard Kim,Regional VP East,Howard.Kim@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Regional VPs - East,368,297,95996.38,7999.70
+Laura Chen,Director Retail Operations East,Laura.Chen@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Regional VPs - East,369,368,356187.35,29682.28
+Ricardo Gomez,Regional Safety & Facilities Manager East,Ricardo.Gomez@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Safety & Facilities - East,371,368,126464.76,10538.73
+Anika Shah,Fresh Training Coordinator Midwest,Anika.Shah@FreshPathHoldings.com,3000,Community Markets Division,Retail Operations,Fresh Ops - Midwest,389,387,346838.97,28903.25
+Savannah Patel,Internal Communications Manager,Savannah.Patel@FreshPathHoldings.com,1087,Corporate,Corporate Comms & Brand,Internal Messaging,265,261,133265.86,11105.49
+Ryan Cho,Press Communications Specialist,Ryan.Cho@FreshPathHoldings.com,1087,Corporate,Corporate Comms & Brand,Press Relations,274,262,81474.67,6789.56
+Amanda Li,Brand Standards Manager,Amanda.Li@FreshPathHoldings.com,1087,Corporate,Corporate Comms & Brand,Brand Standards,281,263,126114.78,10509.56
+Mason Everett,Crisis Communications Manager,Mason.Everett@FreshPathHoldings.com,1087,Corporate,Corporate Comms & Brand,Crisis Comms,289,264,161663.78,13471.98
+Daniela Moretti,President Community Markets,Daniela.Moretti@FreshPathHoldings.com,1087,Community Markets Division,"","",296,1,62794.48,5232.87
+Taryn Bell,Director Sales Analysis,Taryn.Bell@FreshPathHoldings.com,1087,Community Markets Division,Market Analytics & Performance,Sales Analysis,316,298,309379.41,25781.62
+Ravi Kulkarni,VP Manufacturing Supply Chain,Ravi.Kulkarni@FreshPathHoldings.com,3000,FreshPath Foods Division,Manufacturing Supply Chain,"",412,406,234450.59,19537.55
+Sahil Rao,Fresh Training Coordinator East,Sahil.Rao@FreshPathHoldings.com,3002,Community Markets Division,Retail Operations,Fresh Ops - East,378,376,290462.32,24205.19
+Fatima Noor,Real Estate Market Analyst,Fatima.Noor@FreshPathHoldings.com,1087,Community Markets Division,Market Analytics & Performance,Site Location & Leasing,322,298,80798.95,6733.25
+Reese Kimura,Fresh Training Coordinator West,Reese.Kimura@FreshPathHoldings.com,3002,Community Markets Division,Retail Operations,Fresh Ops - West,400,398,410631.58,34219.30
+Jasmine Hollis,Employee Newsletter Editor,Jasmine.Hollis@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Internal Messaging,267,261,86550.46,7212.54
+Sylvia Moreno,Regional VP Midwest,Sylvia.Moreno@FreshPathHoldings.com,3005,Community Markets Division,Retail Operations,Regional VPs - Midwest,379,297,68861.09,5738.42
+Jenny Roberts,Field Operations Trainer Midwest,Jenny.Roberts@FreshPathHoldings.com,3005,Community Markets Division,Retail Operations,Store Operations - Midwest,386,384,78812.96,6567.75
+Liana Park,Director Fresh Ops Midwest,Liana.Park@FreshPathHoldings.com,3005,Community Markets Division,Retail Operations,Fresh Ops - Midwest,387,379,428507.80,35708.98
+Helena Armitage,Store Labor Optimization Specialist,Helena.Armitage@FreshPathHoldings.com,3005,Community Markets Division,Retail Operations,Division Operations,403,297,100511.96,8376.00
+Elise Romano,VP Manufacturing Operations,Elise.Romano@FreshPathHoldings.com,3005,FreshPath Foods Division,Manufacturing Operations,"",407,406,251307.72,20942.31
+Sarah Lindholm,Director Safety & Quality Assurance,Sarah.Lindholm@FreshPathHoldings.com,3005,FreshPath Foods Division,Manufacturing Operations,Safety & Quality Assurance,414,407,394027.02,32835.58
+Hunter McAllister,President FreshPath Foods,Hunter.McAllister@FreshPathHoldings.com,1087,FreshPath Foods Division,"","",406,1,93894.20,7824.52
+Arielle Weiss,District Operations Director Midwest,Arielle.Weiss@FreshPathHoldings.com,1140,Community Markets Division,Retail Operations,Regional VPs - Midwest,381,379,281621.62,23468.47
+Jake Holloway,Regional In-Store Experience Manager Midwest,Jake.Holloway@FreshPathHoldings.com,1140,Community Markets Division,Retail Operations,In-Store Experience - Midwest,383,379,134173.40,11181.12
+Shelly Duarte,Facilities Compliance Specialist,Shelly.Duarte@FreshPathHoldings.com,1140,Community Markets Division,Retail Operations,Division Operations,404,297,106289.73,8857.48
+Nia Franklin,Media Monitoring Analyst,Nia.Franklin@FreshPathHoldings.com,3001,Corporate,Corporate Comms & Brand,Press Relations,275,262,99612.52,8301.04
+Alex Scott,Cashier / Self-Checkout,Alex.Scott@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47108,47098,37337.27,3111.44
+Nina Patel,Store Operations Specialist East,Nina.Patel@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Store Operations - East,374,373,83910.80,6992.57
+Diego Marin,Director Fresh Ops East,Diego.Marin@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Fresh Ops - East,376,368,368488.49,30707.37
+Amy Delgado,Fresh Quality Specialist East,Amy.Delgado@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Fresh Ops - East,377,376,86734.52,7227.88
+Daniel Okafor,In-Store Experience Program Coordinator,Daniel.Okafor@FreshPathHoldings.com,3004,Community Markets Division,Retail Operations,Division Operations,405,297,401406.03,33450.50
+Henry Lopez,Locales General Manager,Henry.Lopez@FreshPathHoldings.com,1087,Community Markets Division,Locales Community Ops,Locales General Manager,328,299,161673.93,13472.83
+Deepak Menon,Director Packaging Suppliers,Deepak.Menon@FreshPathHoldings.com,3000,FreshPath Foods Division,Procurement & Supplier Partnerships,Packaging Suppliers,423,408,306296.42,25524.70
+Anita George,Local Goods Quality Auditor,Anita.George@FreshPathHoldings.com,3000,FreshPath Foods Division,Producer Co-Ops Network,Quality & Standards for Local Goods,437,433,78061.88,6505.16
+Amira Shah,Community Advocate Program Manager,Amira.Shah@FreshPathHoldings.com,1087,Community Markets Division,Locales Community Ops,Community Advocates Program,335,299,134481.21,11206.77
+Pranav Deshpande,FSMA Compliance Specialist,Pranav.Deshpande@FreshPathHoldings.com,3000,FreshPath Foods Division,Food Safety & Compliance,USDA/FSMA Compliance,444,440,97498.59,8124.88
+Greg Hollins,Fleet Logistics Analyst,Greg.Hollins@FreshPathHoldings.com,1087,Community Markets Division,Retail Supply Chain,Regional Fleet Ops,349,300,95610.04,7967.50
+Aisha Farooq,Nutrition & Claims Specialist,Aisha.Farooq@FreshPathHoldings.com,3000,FreshPath Foods Division,Private Label Brands,Regulatory (Nutrition & Compliance),455,451,105099.57,8758.30
+Sienna Lowe,Director Private Label Grocery,Sienna.Lowe@FreshPathHoldings.com,1087,Community Markets Division,Merchandising & Category Management,Private Label Grocery,354,301,351082.37,29256.86
+Omar Siddiqui,Food Safety & QA Specialist,Omar.Siddiqui@FreshPathHoldings.com,3002,FreshPath Foods Division,Manufacturing Operations,Safety & Quality Assurance,419,414,106440.63,8870.05
+Victoria Chen,GM Category Planner,Victoria.Chen@FreshPathHoldings.com,1087,Community Markets Division,Merchandising & Category Management,General Merchandise & Seasonal,362,301,99726.55,8310.55
+Elliot Warner,Supplier Data & Scorecard Analyst,Elliot.Warner@FreshPathHoldings.com,3002,FreshPath Foods Division,Procurement & Supplier Partnerships,Supplier Scorecards & Audit,430,425,74243.68,6186.97
+Jonas Eriksen,Maintenance & Reliability Engineer,Jonas.Eriksen@FreshPathHoldings.com,3005,FreshPath Foods Division,Manufacturing Operations,Maintenance & Engineering,421,416,79322.13,6610.18
+Farid Khan,Packaging Supplier Manager,Farid.Khan@FreshPathHoldings.com,3005,FreshPath Foods Division,Procurement & Supplier Partnerships,Packaging Suppliers,427,423,167022.79,13918.57
+Melissa Granger,Director Traceability Programs,Melissa.Granger@FreshPathHoldings.com,3005,FreshPath Foods Division,Food Safety & Compliance,Traceability Programs,443,410,296610.24,24717.52
+Oscar Martinez,Director Packaging & Labeling,Oscar.Martinez@FreshPathHoldings.com,3005,FreshPath Foods Division,Private Label Brands,Packaging & Labeling,450,411,282549.75,23545.81
+Noelle Greene,Assistant Plant Manager,Noelle.Greene@FreshPathHoldings.com,1140,FreshPath Foods Division,Manufacturing Operations,Plant Directors,418,413,119666.00,9972.17
+Isabella Duarte,Senior Sourcing Manager Ingredients,Isabella.Duarte@FreshPathHoldings.com,1140,FreshPath Foods Division,Procurement & Supplier Partnerships,Ingredient Sourcing,426,422,169760.77,14146.73
+Santiago Rivas,Co-op Operations Supervisor,Santiago.Rivas@FreshPathHoldings.com,1140,FreshPath Foods Division,Producer Co-Ops Network,Co-op Operations Manager,435,431,59499.99,4958.33
+Claire Bishop,HACCP Program Coordinator,Claire.Bishop@FreshPathHoldings.com,1140,FreshPath Foods Division,Food Safety & Compliance,HACCP Programs,445,441,365433.09,30452.76
+Lauren Pike,Brand Manager Private Label,Lauren.Pike@FreshPathHoldings.com,1140,FreshPath Foods Division,Private Label Brands,Brand Development,453,449,160905.06,13408.76
+Jamal Carter,Packaging Engineer,Jamal.Carter@FreshPathHoldings.com,3002,FreshPath Foods Division,Private Label Brands,Packaging & Labeling,454,450,70816.06,5901.34
+Carla Vasquez,Regional Safety & Facilities Manager Midwest,Carla.Vasquez@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Safety & Facilities - Midwest,382,379,146269.34,12189.11
+Marcus Nolan,Store Operations Specialist Midwest,Marcus.Nolan@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Store Operations - Midwest,385,384,81081.02,6756.75
+Connor Hughes,Fresh Quality Specialist Midwest,Connor.Hughes@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Fresh Ops - Midwest,388,387,104493.40,8707.78
+Grace Holloway,Contract Manufacturing Analyst,Grace.Holloway@FreshPathHoldings.com,3001,FreshPath Foods Division,Procurement & Supplier Partnerships,Contract Manufacturing,428,424,97470.23,8122.52
+Harper Quinn,Director Compliance for Co-op Production,Harper.Quinn@FreshPathHoldings.com,3001,FreshPath Foods Division,Producer Co-Ops Network,Compliance for Co-Op Production,434,409,394617.34,32884.78
+Rebecca Cole,Capacity Planning Analyst,Rebecca.Cole@FreshPathHoldings.com,3004,FreshPath Foods Division,Manufacturing Operations,Capacity Planning,420,415,78859.74,6571.64
+Yasmin Hussein,Supplier Performance Auditor,Yasmin.Hussein@FreshPathHoldings.com,3004,FreshPath Foods Division,Procurement & Supplier Partnerships,Supplier Scorecards & Audit,429,425,61391.97,5116.00
+Logan Pierce,Co-op Compliance Analyst,Logan.Pierce@FreshPathHoldings.com,3004,FreshPath Foods Division,Producer Co-Ops Network,Compliance for Co-Op Production,438,434,86369.98,7197.50
+Giulia Romano,Traceability Systems Analyst,Giulia.Romano@FreshPathHoldings.com,3004,FreshPath Foods Division,Food Safety & Compliance,Traceability Programs,447,443,81567.73,6797.31
+Zoe Blackburn,Director Store Operations Midwest,Zoe.Blackburn@FreshPathHoldings.com,1087,Community Markets Division,Retail Operations,Store Operations - Midwest,384,379,417526.22,34793.85
+Elliot Young,Cashier,Elliot.Young@FreshPathFoods.com,1778,Store Operations,Front-End,Cashiers,30630,30625,47005.46,3917.12
+Hunter Robinson,Cashier / Self-Checkout,Hunter.Robinson@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47109,47098,44208.98,3684.08
+Tara Benson,Director Retail Operations Programs,Tara.Benson@FreshPathHoldings.com,1087,Community Markets Division,Retail Operations,Division Operations,401,297,383107.08,31925.59
+Caroline Drake,VP Private Label Brands,Caroline.Drake@FreshPathHoldings.com,1087,FreshPath Foods Division,Private Label Brands,"",411,406,260425.95,21702.16
+Hector Alvarez,Plant Manager Central Facility,Hector.Alvarez@FreshPathHoldings.com,1087,FreshPath Foods Division,Manufacturing Operations,Plant Directors,417,413,159629.49,13302.46
+Yunho Park,Digital Merchandising Specialist,Yunho.Park@FreshPathHoldings.com,3000,Digital Commerce Division,E-Commerce Operations,Digital Merchandising,529,525,87000.10,7250.01
+James Porter,Marketplace Operations Coordinator,James.Porter@FreshPathHoldings.com,3000,Digital Commerce Division,Digital Marketplace,Marketplace Operations,540,536,325055.94,27088.00
+Claudia Mendez,Director Co-op Operations,Claudia.Mendez@FreshPathHoldings.com,1087,FreshPath Foods Division,Producer Co-Ops Network,Co-op Operations Manager,431,409,371152.69,30929.39
+Mei Chen,Refrigerated Transport Analyst,Mei.Chen@FreshPathHoldings.com,3002,FreshPath Foods Division,Manufacturing Supply Chain,Cold Chain Logistics,464,459,87965.93,7330.49
+Bridget O’Donnell,Director USDA/FSMA Compliance,Bridget.ODonnell@FreshPathHoldings.com,1087,FreshPath Foods Division,Food Safety & Compliance,USDA/FSMA Compliance,440,410,354820.53,29568.38
+Henry Patel,Validation & Verification Specialist,Henry.Patel@FreshPathHoldings.com,1087,FreshPath Foods Division,Food Safety & Compliance,HACCP Programs,448,441,73645.49,6137.12
+Karthik Venugopal,Product Data Analyst,Karthik.Venugopal@FreshPathHoldings.com,3002,Digital Commerce Division,E-Commerce Operations,Content & Product Data,531,527,98744.15,8228.68
+Renee Collins,Director Regulatory Nutrition & Compliance,Renee.Collins@FreshPathHoldings.com,1087,FreshPath Foods Division,Private Label Brands,Regulatory (Nutrition & Compliance),451,411,316335.24,26361.27
+Sofia Moreira,Labeling Compliance Coordinator,Sofia.Moreira@FreshPathHoldings.com,3005,FreshPath Foods Division,Private Label Brands,Packaging & Labeling,457,450,313482.12,26123.51
+Ethan Sullivan,VP E-Commerce Operations,Ethan.Sullivan@FreshPathHoldings.com,3005,Digital Commerce Division,E-Commerce Operations,"",519,518,222777.83,18564.82
+Isabella Cruz,Director Online Promotions,Isabella.Cruz@FreshPathHoldings.com,3005,Digital Commerce Division,E-Commerce Operations,Online Promotions,526,519,379255.91,31604.66
+Ravi Desai,Director Assortment Curation,Ravi.Desai@FreshPathHoldings.com,3005,Digital Commerce Division,Digital Marketplace,Assortment Curation,535,520,343148.77,28595.73
+Gregory Holt,Director Order Fulfillment Centers,Gregory.Holt@FreshPathHoldings.com,3005,Digital Commerce Division,Digital Logistics,Order Fulfillment Centers,544,521,356314.99,29692.92
+Monica Alvarez,President Digital Commerce,Monica.Alvarez@FreshPathHoldings.com,1087,Digital Commerce Division,"", ,518,1,81486.77,6790.56
+Elena Popov,Inbound Materials Planner,Elena.Popov@FreshPathHoldings.com,1140,FreshPath Foods Division,Manufacturing Supply Chain,Inbound Materials,462,458,68141.42,5678.45
+Devon Price,VP Digital Logistics,Devon.Price@FreshPathHoldings.com,1140,Digital Commerce Division,Digital Logistics,"",521,518,215575.16,17964.60
+Chloe Adams,Senior Product Owner Web & App,Chloe.Adams@FreshPathHoldings.com,1140,Digital Commerce Division,E-Commerce Operations,Website & App Product Owners,528,524,95216.88,7934.74
+Eduardo Ramos,Producer Onboarding Specialist,Eduardo.Ramos@FreshPathHoldings.com,1140,Digital Commerce Division,Digital Marketplace,Local Producer Onboarding,538,534,87348.95,7279.08
+Aditi Kulkarni,Assortment Analyst,Aditi.Kulkarni@FreshPathHoldings.com,3002,Digital Commerce Division,Digital Marketplace,Assortment Curation,539,535,86483.74,7206.98
+Caleb Harmon,Store Operations Specialist West,Caleb.Harmon@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Store Operations - West,396,395,89919.05,7493.25
+Max Alvarez,Director Fresh Ops West,Max.Alvarez@FreshPathHoldings.com,3001,Community Markets Division,Retail Operations,Fresh Ops - West,398,390,374208.85,31184.07
+Rohan Krishnan,Supply Chain Planning Manager,Rohan.Krishnan@FreshPathHoldings.com,3001,FreshPath Foods Division,Manufacturing Supply Chain,"",461,412,143530.45,11960.87
+Helena Sousa,Carrier Relations Specialist,Helena.Sousa@FreshPathHoldings.com,3001,FreshPath Foods Division,Manufacturing Supply Chain,Outbound Transport to Distribution Centers,466,460,98281.25,8190.10
+Hannah McConnell,VP Customer Engagement,Hannah.McConnell@FreshPathHoldings.com,3001,Digital Commerce Division,Customer Engagement,"",523,518,217748.18,18145.68
+Tyrell Simmons,Cold Chain Logistics Coordinator,Tyrell.Simmons@FreshPathHoldings.com,3004,FreshPath Foods Division,Manufacturing Supply Chain,Cold Chain Logistics,463,459,322877.93,26906.49
+Jenna Tyler,Online Promotions Coordinator,Jenna.Tyler@FreshPathHoldings.com,3004,Digital Commerce Division,E-Commerce Operations,Online Promotions,530,526,417824.18,34818.68
+Layla Anderson,Fraud & Risk Analyst,Layla.Anderson@FreshPathHoldings.com,3004,Digital Commerce Division,Digital Marketplace,Fraud Prevention & Trust,541,537,107886.82,8990.57
+Caleb Johnson,Director Inbound Materials,Caleb.Johnson@FreshPathHoldings.com,1087,FreshPath Foods Division,Manufacturing Supply Chain,Inbound Materials,458,412,303108.57,25259.05
+João Lima,Mobile App Developer,Joao.Lima@FreshPathHoldings.com,3000,Digital Commerce Division,Digital Technology,Mobile App Engineering,564,556,68567.05,5713.92
+Rachel Summers,Director Website & App Product Owners,Rachel.Summers@FreshPathHoldings.com,1087,Digital Commerce Division,E-Commerce Operations,Website & App Product Owners,524,519,290212.44,24184.37
+Ava Thompson,Merchandising Content Coordinator,Ava.Thompson@FreshPathHoldings.com,1087,Digital Commerce Division,E-Commerce Operations,Digital Merchandising,532,525,335335.57,27944.63
+Zayd Rahim,CRM Data Technician,Zayd.Rahim@FreshPathHoldings.com,3000,Digital Commerce Division,Customer Engagement,CRM & Customer Insights,574,567,65747.51,5478.96
+Suraj Menon,Curbside Program Coordinator,Suraj.Menon@FreshPathHoldings.com,3002,Digital Commerce Division,Digital Logistics,Curbside Pickup Programs,550,546,400688.62,33390.72
+Selena Hart,Director Local Producer Onboarding,Selena.Hart@FreshPathHoldings.com,1087,Digital Commerce Division,Digital Marketplace,Local Producer Onboarding,534,520,370733.32,30894.44
+Sydney Harris,Cashier / Self-Checkout,Sydney.Harris@FreshPathFoods.com,2197,Store Operations,Front-End,Cashiers & Self-Check,47110,47098,35706.26,2975.52
+Natalie Romero,Senior FP&A Analyst,Natalie.Romero@FreshPathHoldings.com,3006,Corporate,Finance & Strategy,Financial Planning & Analysis,14,12,90369.66,7530.80
+Liang Chen,Senior Accountant,Liang.Chen@FreshPathHoldings.com,3006,Corporate,Finance & Strategy,Corporate Accounting,25,22,122326.28,10193.86
+Isabella Costa,Senior Tax Analyst,Isabella.Costa@FreshPathHoldings.com,3006,Corporate,Finance & Strategy,Tax & Treasury,34,32,97047.78,8087.32
+Natalie Chen,Manager Competitive Intelligence,Natalie.Chen@FreshPathHoldings.com,3006,Corporate,Finance & Strategy,Corporate Strategy,48,46,130215.31,10851.28
+Alejandro Ruiz,PMO Analyst Integration,Alejandro.Ruiz@FreshPathHoldings.com,3006,Corporate,Finance & Strategy,M&A Integration Office,59,57,93419.44,7784.95
+David Choi,Director Procurement,David.Choi@FreshPathHoldings.com,3006,Corporate,Supply Chain & Operations,Procurement,72,68,333661.12,27805.09
+Ricardo Gomez,Transportation Planning Manager,Ricardo.Gomez@FreshPathHoldings.com,3006,Corporate,Supply Chain & Operations,Transportation,84,71,115216.37,9601.36
+Harvey Elling,Supplier Performance Specialist,Harvey.Elling@FreshPathHoldings.com,3006,Corporate,Supply Chain & Operations,Procurement,92,72,78918.00,6576.50
+Isabel Moretti,Cold Chain Compliance Manager,Isabel.Moretti@FreshPathHoldings.com,3006,Corporate,Supply Chain & Operations,Cold Chain Operations,99,74,121283.51,10106.96
+Isaac Romero,Co-op Support Technician,Isaac.Romero@FreshPathHoldings.com,3006,Corporate,Producer & Community Programs,Co-op Support,118,77,79748.51,6645.71
+Sofia Delgado,Impact Reporting Analyst,Sofia.Delgado@FreshPathHoldings.com,3006,Corporate,Producer & Community Programs,Community Development Fund Governance,123,78,80552.24,6712.69
+Hailey Brooks,Delivery App Partner Success Manager,Hailey.Brooks@FreshPathHoldings.com,3005,Digital Commerce Division,Digital Logistics,Delivery App Partnerships,551,547,110724.20,9227.02
+Lauren Shepard,Payment Systems Analyst,Lauren.Shepard@FreshPathHoldings.com,3005,Digital Commerce Division,Digital Technology,Payment & Checkout,559,555,90757.49,7563.12
+Daniela Moreira,Director Loyalty Rewards Platform,Daniela.Moreira@FreshPathHoldings.com,3005,Digital Commerce Division,Customer Engagement,Loyalty Rewards Platform,566,523,382979.11,31914.93
+Aria Collins,R&D Food Innovation Specialist,Aria.Collins@FreshPathHoldings.com,3005,Digital Commerce Division,Customer Engagement,Innovation & R&D Kitchen,573,569,108514.82,9042.90
+Victor Han,Fulfillment Center Operations Lead,Victor.Han@FreshPathHoldings.com,1140,Digital Commerce Division,Digital Logistics,Order Fulfillment Centers,548,544,69736.77,5811.40
+Ryan Becker,Site Reliability Engineer,Ryan.Becker@FreshPathHoldings.com,1140,Digital Commerce Division,Digital Technology,E-Commerce Platform Engineering,562,554,88846.90,7403.91
+Emily Vargas,Loyalty Program Manager,Emily.Vargas@FreshPathHoldings.com,1140,Digital Commerce Division,Customer Engagement,Loyalty Rewards Platform,570,566,144404.10,12033.68
+Rohan Patel,Customer Insights Analyst,Rohan.Patel@FreshPathHoldings.com,3002,Digital Commerce Division,Customer Engagement,CRM & Customer Insights,571,567,107116.03,8926.34
+Patrick Osei,VP Food Safety & Compliance,Patrick.Osei@FreshPathHoldings.com,3001,FreshPath Foods Division,Food Safety & Compliance,"",410,406,232297.87,19358.16
+Jae-Hyun Park,Director Capacity Planning,JaeHyun.Park@FreshPathHoldings.com,3001,FreshPath Foods Division,Manufacturing Operations,Capacity Planning,415,407,320333.24,26694.44
+Sophia Martins,Director Digital Analytics & Reporting,Sophia.Martins@FreshPathHoldings.com,3001,Digital Commerce Division,Digital Technology,Digital Analytics & Reporting,557,522,324647.71,27053.98
+Savita Iyer,Payments Risk Specialist,Savita.Iyer@FreshPathHoldings.com,3001,Digital Commerce Division,Digital Technology,Payment & Checkout,563,555,90176.84,7514.74
+Nia Thompson,Director Customer Care & Digital Service,Nia.Thompson@FreshPathHoldings.com,3001,Digital Commerce Division,Customer Engagement,Customer Care & Digital Service,568,523,406488.41,33874.03
+Kelly Donovan,Ship-to-Home Logistics Analyst,Kelly.Donovan@FreshPathHoldings.com,3004,Digital Commerce Division,Digital Logistics,Ship-to-Home Operations,549,545,90128.77,7510.73
+Isaac Romero,Mobile App QA Lead,Isaac.Romero@FreshPathHoldings.com,3004,Digital Commerce Division,Digital Technology,Mobile App Engineering,560,556,56694.91,4724.58
+Lily Harris,Digital Service Coordinator,Lily.Harris@FreshPathHoldings.com,3004,Digital Commerce Division,Customer Engagement,Customer Care & Digital Service,572,568,403008.72,33584.06
+Simone Patel,Senior Recruiter,Simone.Patel@FreshPathHoldings.com,3006,Corporate,Human Resources,Talent Acquisition,133,125,102238.81,8519.90
+Marisol Reyes,Corporate Trainer,Marisol.Reyes@FreshPathHoldings.com,3006,Corporate,Human Resources,Training & Development,142,126,68684.94,5723.74
+Mei-Ling Zhou,Benefits Program Manager,MeiLing.Zhou@FreshPathHoldings.com,3006,Corporate,Human Resources,Compensation & Benefits,159,128,135595.51,11299.63
+Aleah Washington,Internal Communications Specialist,Aleah.Washington@FreshPathHoldings.com,3006,Corporate,Human Resources,Employee Experience,166,129,105564.77,8797.06
+Emily Sandoval,VP Retail & Store IT Support,Emily.Sandoval@FreshPathHoldings.com,3006,Corporate,Information Technology,Retail & Store IT Support,175,172,284522.56,23710.21
+Luis Ortega,Identity & Access Management Specialist,Luis.Ortega@FreshPathHoldings.com,3006,Corporate,Information Technology,Infrastructure & Security,183,173,91017.28,7584.77
+Hunter Jacobs,CRM Administrator,Hunter.Jacobs@FreshPathHoldings.com,3006,Corporate,Information Technology,Corporate Systems,192,174,80745.17,6728.76
+Anthony Delgado,Director Field IT Support,Anthony.Delgado@FreshPathHoldings.com,3006,Corporate,Information Technology,Retail & Store IT Support,196,175,430169.45,35847.45
+Zoe Delgado,Digital Solutions Architect,Zoe.Delgado@FreshPathHoldings.com,3006,Corporate,Information Technology,Digital Systems Integration,216,177,69397.52,5783.13
+Sophia Liang,VP Environmental & Safety Compliance,Sophia.Liang@FreshPathHoldings.com,3006,Corporate,Legal, Risk & Compliance,227,223,275366.61,22947.22
+Tyler Brown,Legal Operations Manager,Tyler.Brown@FreshPathHoldings.com,3006,Corporate,Legal, Risk & Compliance,231,224,123203.98,10267.00
+Raj Patel,Vendor Risk Assessment Analyst,Raj.Patel@FreshPathHoldings.com,3006,Corporate,Legal, Risk & Compliance,243,225,85541.25,7128.44
+Lane Johnson,Float Associate (Part-Time),Lane.Johnson@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47111,47098,43914.96,3659.58
+Alessandra Ruiz,Director Press Relations,Alessandra.Ruiz@FreshPathHoldings.com,3006,Corporate,Corporate Comms & Brand,Press Relations,262,260,348647.87,29053.99
+Tomás Alvarez,Digital Content Writer,Tomas.Alvarez@FreshPathHoldings.com,3006,Corporate,Corporate Comms & Brand,Internal Messaging,270,261,66442.34,5536.86
+Clara Hughes,Media Relations Manager,Clara.Hughes@FreshPathHoldings.com,3006,Corporate,Corporate Comms & Brand,Press Relations,273,262,131358.10,10946.51
+Marco Fontana,Visual Identity Specialist,Marco.Fontana@FreshPathHoldings.com,3006,Corporate,Corporate Comms & Brand,Brand Standards,282,263,81364.17,6780.35
+Brynn Walker,Crisis Messaging Specialist,Brynn.Walker@FreshPathHoldings.com,3006,Corporate,Corporate Comms & Brand,Crisis Comms,292,264,77043.57,6420.30
+Chase Ramirez,Director Market Strategy,Chase.Ramirez@FreshPathHoldings.com,3006,Community Markets Division,Market Analytics & Performance,Market Strategy,319,298,322851.88,26904.32
+Quinn Hopkins,Site Economics Analyst,Quinn.Hopkins@FreshPathHoldings.com,3006,Community Markets Division,Market Analytics & Performance,Site Location & Leasing,326,298,88166.70,7347.22
+Nolan Breyer,Producer Partnerships Lead,Nolan.Breyer@FreshPathHoldings.com,3006,Community Markets Division,Locales Community Ops,Producer Partnerships Team,330,299,64646.49,5387.21
+Leah Kimura,Community Advocate Field Specialist,Leah.Kimura@FreshPathHoldings.com,3006,Community Markets Division,Locales Community Ops,Community Advocates Program,337,299,109283.10,9106.93
+Tessa Ngo,Community Ops Program Analyst,Tessa.Ngo@FreshPathHoldings.com,3006,Community Markets Division,Locales Community Ops,Community Advocates Program,341,299,85643.69,7136.97
+Whitney Hall,Director Store Distribution,Whitney.Hall@FreshPathHoldings.com,3006,Community Markets Division,Retail Supply Chain,Store Distribution,345,300,293597.02,24466.42
+Nate Serrano,Distribution Routing Analyst,Nate.Serrano@FreshPathHoldings.com,3006,Community Markets Division,Retail Supply Chain,Store Distribution,351,300,73593.03,6132.75
+Benjamin Ortiz,Director Perishables & Fresh,Benjamin.Ortiz@FreshPathHoldings.com,3006,Community Markets Division,Merchandising & Category Management,Perishables & Fresh,357,301,380428.13,31702.34
+Kelsey Moran,Promotions Analyst,Kelsey.Moran@FreshPathHoldings.com,3006,Community Markets Division,Merchandising & Category Management,Pricing & Promotions,364,301,93974.54,7831.21
+Jamal Edwards,Regional VP West,Jamal.Edwards@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,Regional VPs - West,390,297,76750.36,6395.86
+Serena Blake,Regional Safety & Facilities Manager West,Serena.Blake@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,Safety & Facilities - West,393,390,113235.95,9436.33
+Tiffany Zhao,Regional In-Store Experience Manager West,Tiffany.Zhao@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,In-Store Experience - West,394,390,140992.79,11749.40
+Trevor Smith,Director Store Operations West,Trevor.Smith@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,Store Operations - West,395,390,365805.71,30483.81
+Bryce Montoya,Field Operations Trainer West,Bryce.Montoya@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,Store Operations - West,397,395,65981.97,5498.50
+Elena Navarro,Fresh Quality Specialist West,Elena.Navarro@FreshPathHoldings.com,3006,Community Markets Division,Retail Operations,Fresh Ops - West,399,398,74153.58,6179.46
+Mariana Costa,VP Produce Co-Ops Network,Mariana.Costa@FreshPathHoldings.com,3006,FreshPath Foods Division,Producer Co-Ops Network,"",409,406,212357.25,17696.44
+Angela Rossi,Director Maintenance & Engineering,Angela.Rossi@FreshPathHoldings.com,3006,FreshPath Foods Division,Manufacturing Operations,Maintenance & Engineering,416,407,297174.80,24764.57
+Nikhil Iyer,Director Producer Relations,Nikhil.Iyer@FreshPathHoldings.com,3006,FreshPath Foods Division,Producer Co-Ops Network,Producer Relations,432,409,313402.05,26116.84
+Serena Valdez,Producer Onboarding Coordinator,Serena.Valdez@FreshPathHoldings.com,3006,FreshPath Foods Division,Producer Co-Ops Network,Producer Relations,439,432,322743.13,26895.26
+Yu Ling,Director Facility Audits,Yu.Ling@FreshPathHoldings.com,3006,FreshPath Foods Division,Food Safety & Compliance,Facility Audits,442,410,309507.26,25792.27
+Stephanie Wu,Director Brand Development,Stephanie.Wu@FreshPathHoldings.com,3006,FreshPath Foods Division,Private Label Brands,Brand Development,449,411,442832.00,36902.67
+Dylan McKay,R&D Kitchen Product Developer,Dylan.McKay@FreshPathHoldings.com,3006,FreshPath Foods Division,Private Label Brands,Innovation & R&D Kitchen,456,452,94184.70,7848.72
+Isidro Vega,Director Cold Chain Logistics,Isidro.Vega@FreshPathHoldings.com,3006,FreshPath Foods Division,Manufacturing Supply Chain,Cold Chain Logistics,459,412,319184.12,26598.68
+Logan Barrett,Outbound Routing Analyst,Logan.Barrett@FreshPathHoldings.com,3006,FreshPath Foods Division,Manufacturing Supply Chain,Outbound Transport to Distribution Centers,465,460,83102.65,6925.22
+Lara Moretti,VP Digital Marketplace,Lara.Moretti@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Marketplace,"",520,518,220989.28,18415.77
+Marcus Nguyen,Director Digital Merchandising,Marcus.Nguyen@FreshPathHoldings.com,3006,Digital Commerce Division,E-Commerce Operations,Digital Merchandising,525,519,363618.91,30301.58
+Monique Alvarez,Director Fraud Prevention & Trust,Monique.Alvarez@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Marketplace,Fraud Prevention & Trust,537,520,394132.56,32844.38
+Beatriz Silva,Product Assortment Coordinator,Beatriz.Silva@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Marketplace,Assortment Curation,543,535,368936.89,30744.74
+Andres Villalobos,Director Curbside Pickup Programs,Andres.Villalobos@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Logistics,Curbside Pickup Programs,546,521,432768.62,36064.05
+Darnell Richardson,Fulfillment Data & Process Analyst,Darnell.Richardson@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Logistics,Order Fulfillment Centers,552,544,76575.71,6381.31
+Takeo Nakamura,Director Mobile App Engineering,Takeo.Nakamura@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Technology,Mobile App Engineering,556,522,416698.57,34724.88
+Gabriela Costa,Digital Reporting Analyst,Gabriela.Costa@FreshPathHoldings.com,3006,Digital Commerce Division,Digital Technology,Digital Analytics & Reporting,561,557,101678.44,8473.20
+Ryan Flores,Float Associate (Part-Time),Ryan.Flores@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47112,47098,46619.74,3884.98
+Henry Thompson,Financial Communications Analyst,Henry.Thompson@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Investor Relations,42,40,85942.37,7161.86
+Julian Marks,Director Strategic Planning,Julian.Marks@FreshPathHoldings.com,3005,Corporate,Finance & Strategy,Corporate Strategy,47,8,308925.95,25743.83
+Linh Tran,Delivery Platform Operations Analyst,Linh.Tran@FreshPathHoldings.com,1087,Digital Commerce Division,Digital Logistics,Delivery App Partnerships,553,547,80529.85,6710.82
+Jenny Caldwell,Director Payment & Checkout,Jenny.Caldwell@FreshPathHoldings.com,1087,Digital Commerce Division,Digital Technology,Payment & Checkout,555,522,374560.19,31213.35
+Tara Williams,Tagging & Analytics Implementation Specialist,Tara.Williams@FreshPathHoldings.com,1087,Digital Commerce Division,Digital Technology,Digital Analytics & Reporting,565,557,86456.44,7204.70
+Carter Hill,Director CRM & Customer Insights,Carter.Hill@FreshPathHoldings.com,1087,Digital Commerce Division,Customer Engagement,CRM & Customer Insights,567,523,441114.58,36759.55
+Morgan Lee,Customer Escalations Specialist,Morgan.Lee@FreshPathHoldings.com,1087,Digital Commerce Division,Customer Engagement,Customer Care & Digital Service,575,568,75054.81,6254.57
+Victor Shah,VP Procurement & Supplier Partnerships,Victor.Shah@FreshPathHoldings.com,1140,FreshPath Foods Division,Procurement & Supplier Partnerships,"",408,406,297369.21,24780.77
+Martin Delgado,Director Plant Operations,Martin.Delgado@FreshPathHoldings.com,1140,FreshPath Foods Division,Manufacturing Operations,Plant Directors,413,407,319208.57,26600.71
+Ahmed El-Tayeb,Director HACCP Programs,Ahmed.ElTayeb@FreshPathHoldings.com,3001,FreshPath Foods Division,Food Safety & Compliance,HACCP Programs,441,410,337624.89,28135.41
+Noah Franklin,Food Safety Auditor,Noah.Franklin@FreshPathHoldings.com,3001,FreshPath Foods Division,Food Safety & Compliance,Facility Audits,446,442,65723.26,5476.94
+Tomasz Novak,Director Innovation & R&D Kitchen,Tomasz.Novak@FreshPathHoldings.com,3001,FreshPath Foods Division,Private Label Brands,Innovation & R&D Kitchen,452,411,425841.16,35486.76
+Liam O’Reilly,Director Content & Product Data,Liam.OReilly@FreshPathHoldings.com,3001,Digital Commerce Division,E-Commerce Operations,Content & Product Data,527,519,332506.35,27708.86
+Taylor Brooks,Director Marketplace Operations,Taylor.Brooks@FreshPathHoldings.com,3001,Digital Commerce Division,Digital Marketplace,Marketplace Operations,536,520,392005.42,32667.12
+Nikhil Shah,Marketplace Experience Specialist,Nikhil.Shah@FreshPathHoldings.com,3001,Digital Commerce Division,Digital Marketplace,Marketplace Operations,542,536,92657.75,7721.48
+Megan Larson,Director Delivery App Partnerships,Megan.Larson@FreshPathHoldings.com,3001,Digital Commerce Division,Digital Logistics,Delivery App Partnerships,547,521,360198.57,30016.55
+Julia Fernandez,Loyalty Rewards Analyst,Julia.Fernandez@FreshPathHoldings.com,3001,Digital Commerce Division,Customer Engagement,Loyalty Rewards Platform,576,566,89832.78,7486.06
+Drew Williams,Backroom Associate,Drew.Williams@FreshPathFoods.com,1524,Store Operations,Center Store,Backroom,21088,21076,45983.57,3831.96
+Jamie Sanchez,Backroom Associate,Jamie.Sanchez@FreshPathFoods.com,1524,Store Operations,Center Store,Backroom,21089,21076,36316.59,3026.38
+Dakota Ramirez,Backroom Associate,Dakota.Ramirez@FreshPathFoods.com,1524,Store Operations,Center Store,Backroom,21090,21076,45022.71,3751.89
+Blake Hill,Online Order Picker / Curbside,Blake.Hill@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21092,21076,35866.82,2988.90
+Parker Thompson,Online Order Picker / Curbside,Parker.Thompson@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21093,21076,37109.80,3092.48
+Taylor King,Online Order Picker / Curbside,Taylor.King@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21094,21076,45749.48,3812.46
+Drew Jackson,Online Order Picker / Curbside,Drew.Jackson@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21095,21076,41559.22,3463.27
+Quinn Rodriguez,Online Order Picker / Curbside,Quinn.Rodriguez@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21096,21076,41053.23,3421.10
+Skyler Rodriguez,Online Order Picker / Curbside,Skyler.Rodriguez@FreshPathFoods.com,1524,Store Operations,Center Store,Online Fulfillment,21097,21076,37054.50,3087.88
+Emery Thomas,Fresh Foods Manager,Emery.Thomas@FreshPathFoods.com,1524,Store Operations,Fresh Foods,"",21098,21048,140406.20,11700.52
+Hunter Garcia,Fresh Associate,Hunter.Garcia@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21099,21098,36898.18,3074.85
+Blake Brown,Fresh Associate,Blake.Brown@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21101,21098,46454.23,3871.19
+Charlie Lee,Fresh Associate,Charlie.Lee@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21102,21098,38873.97,3239.50
+Emery Hill,Fresh Associate,Emery.Hill@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21103,21098,42211.79,3517.65
+Jess Jackson,Fresh Associate,Jess.Jackson@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21104,21098,49880.24,4156.69
+Casey Moore,Fresh Associate,Casey.Moore@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21105,21098,45299.76,3774.98
+Sydney Brown,Fresh Associate,Sydney.Brown@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Fresh Associates,21106,21098,47620.35,3968.36
+Drew Jackson,Produce / Bakery Specialist,Drew.Jackson@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Produce & Bakery,21107,21098,86593.90,7216.16
+Quinn Thompson,Meat & Seafood Specialist,Quinn.Thompson@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Meat & Seafood,21109,21098,71620.37,5968.36
+Morgan Young,Meat & Seafood Specialist,Morgan.Young@FreshPathFoods.com,1524,Store Operations,Fresh Foods,Meat & Seafood,21110,21098,74916.45,6243.04
+Elliot White,Night Ops Lead,Elliot.White@FreshPathFoods.com,1524,Store Operations,Night Operations,"",21111,21048,60076.76,5006.40
+Alex Hill,Overnight Stocker,Alex.Hill@FreshPathFoods.com,1524,Store Operations,Night Operations,Overnight Stockers,21112,21111,41029.28,3419.11
+Parker Thomas,Overnight Stocker,Parker.Thomas@FreshPathFoods.com,1524,Store Operations,Night Operations,Overnight Stockers,21113,21111,47686.17,3973.85
+Logan Allen,Overnight Stocker,Logan.Allen@FreshPathFoods.com,1524,Store Operations,Night Operations,Overnight Stockers,21114,21111,40193.99,3349.50
+Kai Lewis,Float Associate (Part-Time),Kai.Lewis@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47113,47098,44015.22,3667.94
+Lane Hill,Store Manager,Lane.Hill@FreshPathFoods.com,1525,Store Operations,Store Leadership,"",21116,,116919.14,9743.26
+Cameron Taylor,Assistant Manager,Cameron.Taylor@FreshPathFoods.com,1525,Store Operations,Store Leadership,"",21118,21116,70717.26,5893.10
+Elliot Smith,Front-End Lead,Elliot.Smith@FreshPathFoods.com,1525,Store Operations,Front-End,"",21119,21117,69426.33,5785.53
+Kai Gonzalez,Cashier / Self-Checkout,Kai.Gonzalez@FreshPathFoods.com,1525,Store Operations,Front-End,Cashiers & Self-Check,21120,21119,40133.98,3344.50
+Riley Johnson,Cashier / Self-Checkout,Riley.Johnson@FreshPathFoods.com,1525,Store Operations,Front-End,Cashiers & Self-Check,21121,21119,36258.11,3021.51
+Alex Robinson,Cashier / Self-Checkout,Alex.Robinson@FreshPathFoods.com,1525,Store Operations,Front-End,Cashiers & Self-Check,21122,21119,49892.06,4157.67
+Robin Miller,Cashier / Self-Checkout,Robin.Miller@FreshPathFoods.com,1525,Store Operations,Front-End,Cashiers & Self-Check,21123,21119,36907.74,3075.64
+Blake Perez,Cashier / Self-Checkout,Blake.Perez@FreshPathFoods.com,1525,Store Operations,Front-End,Cashiers & Self-Check,21125,21119,48177.96,4014.83
+Blake Rodriguez,Float Associate (Part-Time),Blake.Rodriguez@FreshPathFoods.com,1525,Store Operations,Front-End,Float Associates,21126,21119,39527.52,3293.96
+Charlie Walker,Float Associate (Part-Time),Charlie.Walker@FreshPathFoods.com,1525,Store Operations,Front-End,Float Associates,21127,21119,44754.45,3729.54
+Reese Young,Float Associate (Part-Time),Reese.Young@FreshPathFoods.com,1525,Store Operations,Front-End,Float Associates,21128,21119,39935.09,3327.92
+Kendall Thompson,Float Associate (Part-Time),Kendall.Thompson@FreshPathFoods.com,1525,Store Operations,Front-End,Float Associates,21129,21119,40871.81,3405.98
+Dakota Taylor,Float Associate (Part-Time),Dakota.Taylor@FreshPathFoods.com,1525,Store Operations,Front-End,Float Associates,21130,21119,38931.69,3244.31
+Micah Sanchez,Customer Service Associate,Micah.Sanchez@FreshPathFoods.com,1525,Store Operations,Front-End,Customer Service,21131,21119,40145.66,3345.47
+Casey Lewis,Customer Service Associate,Casey.Lewis@FreshPathFoods.com,1525,Store Operations,Front-End,Customer Service,21132,21119,41160.51,3430.04
+Ryan Walker,Customer Service Associate,Ryan.Walker@FreshPathFoods.com,1525,Store Operations,Front-End,Customer Service,21134,21119,42673.04,3556.09
+Reese Perez,Center Store Lead,Reese.Perez@FreshPathFoods.com,1525,Store Operations,Center Store,"",21135,21117,78589.13,6549.09
+Emery Martin,Grocery Stocker,Emery.Martin@FreshPathFoods.com,1525,Store Operations,Center Store,Grocery Stockers,21136,21135,35628.21,2969.02
+Payton Miller,Grocery Stocker,Payton.Miller@FreshPathFoods.com,1525,Store Operations,Center Store,Grocery Stockers,21137,21135,42546.02,3545.50
+Hayden Robinson,Grocery Stocker,Hayden.Robinson@FreshPathFoods.com,1525,Store Operations,Center Store,Grocery Stockers,21138,21135,43763.37,3646.95
+Jamie Lopez,Grocery Stocker,Jamie.Lopez@FreshPathFoods.com,1525,Store Operations,Center Store,Grocery Stockers,21139,21135,48802.95,4066.91
+Skyler Clark,Grocery Stocker,Skyler.Clark@FreshPathFoods.com,1525,Store Operations,Center Store,Grocery Stockers,21140,21135,35737.38,2978.12
+Kendall Miller,Backroom Associate,Kendall.Miller@FreshPathFoods.com,1525,Store Operations,Center Store,Backroom,21141,21135,43602.49,3633.54
+Dakota Thomas,Backroom Associate,Dakota.Thomas@FreshPathFoods.com,1525,Store Operations,Center Store,Backroom,21142,21135,47804.45,3983.70
+Lane Rodriguez,Online Order Picker,Lane.Rodriguez@FreshPathFoods.com,1525,Store Operations,Center Store,Online Fulfillment,21144,21135,48144.39,4012.03
+Corey Moore,Online Order Picker,Corey.Moore@FreshPathFoods.com,1525,Store Operations,Center Store,Online Fulfillment,21145,21135,35285.65,2940.47
+Logan Robinson,Online Order Picker,Logan.Robinson@FreshPathFoods.com,1525,Store Operations,Center Store,Online Fulfillment,21146,21135,45986.82,3832.24
+Morgan Rodriguez,Online Order Picker,Morgan.Rodriguez@FreshPathFoods.com,1525,Store Operations,Center Store,Online Fulfillment,21147,21135,48996.70,4083.06
+Casey Thompson,Fresh Foods Lead,Casey.Thompson@FreshPathFoods.com,1525,Store Operations,Fresh Foods,"",21148,21117,71429.94,5952.50
+Morgan Miller,Fresh Associate,Morgan.Miller@FreshPathFoods.com,1525,Store Operations,Fresh Foods,Fresh Associates,21149,21148,41585.44,3465.45
+Parker Taylor,Fresh Associate,Parker.Taylor@FreshPathFoods.com,1525,Store Operations,Fresh Foods,Fresh Associates,21150,21148,35673.22,2972.77
+Lane Brown,Produce / Bakery Specialist,Lane.Brown@FreshPathFoods.com,1525,Store Operations,Fresh Foods,Produce & Bakery,21152,21148,88811.85,7400.99
+Kendall Hernandez,Produce / Bakery Specialist,Kendall.Hernandez@FreshPathFoods.com,1525,Store Operations,Fresh Foods,Produce & Bakery,21153,21148,71159.87,5929.99
+Robin Flores,Store Manager,Robin.Flores@FreshPathFoods.com,1526,Store Operations,Store Leadership,"",21154,,116041.95,9670.16
+Hunter Flores,Assistant Manager,Hunter.Flores@FreshPathFoods.com,1526,Store Operations,Store Leadership,"",21155,21154,74455.12,6204.59
+Dakota Allen,Assistant Manager,Dakota.Allen@FreshPathFoods.com,1526,Store Operations,Store Leadership,"",21156,21154,63730.36,5310.86
+Logan Jackson,Front-End Lead,Logan.Jackson@FreshPathFoods.com,1526,Store Operations,Front-End,"",21157,21155,60356.80,5029.73
+Micah Walker,Cashier / Self-Checkout,Micah.Walker@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21158,21157,35967.36,2997.28
+Lane Jones,Cashier / Self-Checkout,Lane.Jones@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21160,21157,44330.44,3694.20
+Cameron Hill,Cashier / Self-Checkout,Cameron.Hill@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21161,21157,42586.13,3548.84
+Corey Williams,Cashier / Self-Checkout,Corey.Williams@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21162,21157,47256.53,3938.04
+Reese Lewis,Cashier / Self-Checkout,Reese.Lewis@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21163,21157,47915.13,3992.93
+Avery Hill,Cashier / Self-Checkout,Avery.Hill@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21164,21157,44234.37,3686.20
+Avery Martinez,Cashier / Self-Checkout,Avery.Martinez@FreshPathFoods.com,1526,Store Operations,Front-End,Cashiers & Self-Check,21165,21157,35191.35,2932.61
+Casey Clark,Front-End Lead,Casey.Clark@FreshPathFoods.com,1811,Store Operations,Front-End,"",32028,32027,72380.74,6031.73
+Jamie Gonzalez,Float Associate (Part-Time),Jamie.Gonzalez@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47114,47098,47398.68,3949.89
+Corey Thomas,Float Associate (Part-Time),Corey.Thomas@FreshPathFoods.com,1526,Store Operations,Front-End,Float Associates,21167,21157,43483.36,3623.61
+Lane White,Float Associate (Part-Time),Lane.White@FreshPathFoods.com,1526,Store Operations,Front-End,Float Associates,21168,21157,44736.21,3728.02
+Riley Jackson,Customer Service Associate,Riley.Jackson@FreshPathFoods.com,1526,Store Operations,Front-End,Customer Service,21170,21157,48756.48,4063.04
+Logan Garcia,Customer Service Associate,Logan.Garcia@FreshPathFoods.com,1526,Store Operations,Front-End,Customer Service,21171,21157,37009.62,3084.14
+Riley Clark,Customer Service Associate,Riley.Clark@FreshPathFoods.com,1526,Store Operations,Front-End,Customer Service,21172,21157,45072.68,3756.06
+Logan Lopez,Center Store Lead,Logan.Lopez@FreshPathFoods.com,1526,Store Operations,Center Store,"",21173,21155,55108.99,4592.42
+Taylor Sanchez,Grocery Stocker,Taylor.Sanchez@FreshPathFoods.com,1526,Store Operations,Center Store,Grocery Stockers,21174,21173,48869.77,4072.48
+Emery Hill,Grocery Stocker,Emery.Hill@FreshPathFoods.com,1526,Store Operations,Center Store,Grocery Stockers,21175,21173,36687.56,3057.30
+Riley Williams,Grocery Stocker,Riley.Williams@FreshPathFoods.com,1526,Store Operations,Center Store,Grocery Stockers,21176,21173,36423.26,3035.27
+Alex Moore,Grocery Stocker,Alex.Moore@FreshPathFoods.com,1526,Store Operations,Center Store,Grocery Stockers,21177,21173,39995.11,3332.93
+Adrian Taylor,Online Order Picker,Adrian.Taylor@FreshPathFoods.com,1526,Store Operations,Center Store,Online Fulfillment,21179,21173,38214.50,3184.54
+Parker Sanchez,Online Order Picker,Parker.Sanchez@FreshPathFoods.com,1526,Store Operations,Center Store,Online Fulfillment,21180,21173,43776.82,3648.07
+Elliot Jackson,Online Order Picker,Elliot.Jackson@FreshPathFoods.com,1526,Store Operations,Center Store,Online Fulfillment,21181,21173,41643.71,3470.31
+Rowan Wilson,Fresh Foods Lead,Rowan.Wilson@FreshPathFoods.com,1526,Store Operations,Fresh Foods,"",21182,21155,55854.39,4654.53
+Sydney Torres,Fresh Associate,Sydney.Torres@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Fresh Associates,21183,21182,39794.78,3316.23
+Devin Nguyen,Fresh Associate,Devin.Nguyen@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Fresh Associates,21184,21182,47156.49,3929.71
+Riley Taylor,Fresh Associate,Riley.Taylor@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Fresh Associates,21185,21182,45345.52,3778.79
+Alex Brown,Fresh Associate,Alex.Brown@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Fresh Associates,21187,21182,45471.75,3789.31
+Shawn Martinez,Produce / Bakery Specialist,Shawn.Martinez@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Produce & Bakery,21188,21182,82438.92,6869.91
+Sydney Lewis,Produce / Bakery Specialist,Sydney.Lewis@FreshPathFoods.com,1526,Store Operations,Fresh Foods,Produce & Bakery,21189,21182,73986.56,6165.55
+Adrian Allen,Store Manager,Adrian.Allen@FreshPathFoods.com,1527,Store Operations,Store Leadership,"",21190,,97261.02,8105.08
+Blake Lee,Assistant Manager,Blake.Lee@FreshPathFoods.com,1527,Store Operations,Store Leadership,"",21191,21190,84953.56,7079.46
+Sydney Robinson,Assistant Manager,Sydney.Robinson@FreshPathFoods.com,1527,Store Operations,Store Leadership,"",21192,21190,89414.12,7451.18
+Sam Brown,Front-End Lead,Sam.Brown@FreshPathFoods.com,1527,Store Operations,Front-End,"",21193,21191,67346.18,5612.18
+Hunter Lee,Cashier / Self-Checkout,Hunter.Lee@FreshPathFoods.com,1527,Store Operations,Front-End,Cashiers & Self-Check,21195,21193,37100.67,3091.72
+Robin Miller,Cashier / Self-Checkout,Robin.Miller@FreshPathFoods.com,1527,Store Operations,Front-End,Cashiers & Self-Check,21196,21193,39831.21,3319.27
+Morgan Hill,Cashier / Self-Checkout,Morgan.Hill@FreshPathFoods.com,1527,Store Operations,Front-End,Cashiers & Self-Check,21197,21193,43678.78,3639.90
+Parker Gonzalez,Cashier / Self-Checkout,Parker.Gonzalez@FreshPathFoods.com,1527,Store Operations,Front-End,Cashiers & Self-Check,21198,21193,36126.40,3010.53
+Hunter White,Cashier / Self-Checkout,Hunter.White@FreshPathFoods.com,1527,Store Operations,Front-End,Cashiers & Self-Check,21199,21193,49150.36,4095.86
+Parker Williams,Float Associate (Part-Time),Parker.Williams@FreshPathFoods.com,1527,Store Operations,Front-End,Float Associates,21200,21193,40476.26,3373.02
+Alex Williams,Float Associate (Part-Time),Alex.Williams@FreshPathFoods.com,1527,Store Operations,Front-End,Float Associates,21201,21193,48688.76,4057.40
+Shane Williams,Float Associate (Part-Time),Shane.Williams@FreshPathFoods.com,1527,Store Operations,Front-End,Float Associates,21202,21193,46707.83,3892.32
+Parker Rodriguez,Float Associate (Part-Time),Parker.Rodriguez@FreshPathFoods.com,1527,Store Operations,Front-End,Float Associates,21204,21193,44100.79,3675.07
+Dakota Allen,Customer Service Associate,Dakota.Allen@FreshPathFoods.com,1527,Store Operations,Front-End,Customer Service,21205,21193,44401.76,3700.15
+Kendall Walker,Customer Service Associate,Kendall.Walker@FreshPathFoods.com,1527,Store Operations,Front-End,Customer Service,21206,21193,44570.05,3714.17
+Micah Perez,Customer Service Associate,Micah.Perez@FreshPathFoods.com,1527,Store Operations,Front-End,Customer Service,21207,21193,44430.82,3702.57
+Hayden Sanchez,Center Store Lead,Hayden.Sanchez@FreshPathFoods.com,1527,Store Operations,Center Store,"",21208,21191,68843.21,5736.93
+Jesse Scott,Grocery Stocker,Jesse.Scott@FreshPathFoods.com,1527,Store Operations,Center Store,Grocery Stockers,21209,21208,49796.21,4149.68
+Devin Davis,Grocery Stocker,Devin.Davis@FreshPathFoods.com,1527,Store Operations,Center Store,Grocery Stockers,21210,21208,45984.36,3832.03
+Robin Hernandez,Grocery Stocker,Robin.Hernandez@FreshPathFoods.com,1527,Store Operations,Center Store,Grocery Stockers,21211,21208,46654.20,3887.85
+Shawn Johnson,Grocery Stocker,Shawn.Johnson@FreshPathFoods.com,1527,Store Operations,Center Store,Grocery Stockers,21213,21208,38234.60,3186.22
+Blake Jackson,Grocery Stocker,Blake.Jackson@FreshPathFoods.com,1527,Store Operations,Center Store,Grocery Stockers,21214,21208,36257.06,3021.42
+Elliot Clark,Backroom Associate,Elliot.Clark@FreshPathFoods.com,1527,Store Operations,Center Store,Backroom,21215,21208,42243.42,3520.28
+Parker Anderson,Online Order Picker,Parker.Anderson@FreshPathFoods.com,1527,Store Operations,Center Store,Online Fulfillment,21216,21208,42711.21,3559.27
+Logan Jackson,Online Order Picker,Logan.Jackson@FreshPathFoods.com,1527,Store Operations,Center Store,Online Fulfillment,21217,21208,47437.73,3953.14
+Devin King,Online Order Picker,Devin.King@FreshPathFoods.com,1527,Store Operations,Center Store,Online Fulfillment,21219,21208,43562.80,3630.23
+Hayden Jones,Fresh Foods Lead,Hayden.Jones@FreshPathFoods.com,1527,Store Operations,Fresh Foods,"",21220,21191,68176.77,5681.40
+Devin Gonzalez,Fresh Associate,Devin.Gonzalez@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Fresh Associates,21222,21220,44228.22,3685.68
+Dakota Davis,Fresh Associate,Dakota.Davis@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Fresh Associates,21223,21220,47420.65,3951.72
+Shawn Lee,Fresh Associate,Shawn.Lee@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Fresh Associates,21224,21220,37362.51,3113.54
+Charlie Wilson,Fresh Associate,Charlie.Wilson@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Fresh Associates,21225,21220,43914.98,3659.58
+Emery Jones,Produce / Bakery Specialist,Emery.Jones@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Produce & Bakery,21226,21220,93744.42,7812.04
+Sam White,Produce / Bakery Specialist,Sam.White@FreshPathFoods.com,1527,Store Operations,Fresh Foods,Produce & Bakery,21227,21220,76567.40,6380.62
+Jamie Young,Store Manager,Jamie.Young@FreshPathFoods.com,1528,Store Operations,Store Leadership,"",21228,,90555.86,7546.32
+Skyler Thompson,Assistant Manager,Skyler.Thompson@FreshPathFoods.com,1528,Store Operations,Store Leadership,"",21230,21228,71811.58,5984.30
+Lane White,Front-End Lead,Lane.White@FreshPathFoods.com,1528,Store Operations,Front-End,"",21231,21229,60685.54,5057.13
+Shane Clark,Cashier / Self-Checkout,Shane.Clark@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21232,21231,37569.87,3130.82
+Emery Clark,Cashier / Self-Checkout,Emery.Clark@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21233,21231,45014.03,3751.17
+Alex Williams,Cashier / Self-Checkout,Alex.Williams@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21234,21231,44141.68,3678.47
+Reese Anderson,Cashier / Self-Checkout,Reese.Anderson@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21235,21231,44653.28,3721.11
+Micah Lee,Cashier / Self-Checkout,Micah.Lee@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21236,21231,36320.09,3026.67
+Lane Sanchez,Cashier / Self-Checkout,Lane.Sanchez@FreshPathFoods.com,1528,Store Operations,Front-End,Cashiers & Self-Check,21238,21231,40839.00,3403.25
+Elliot King,Float Associate (Part-Time),Elliot.King@FreshPathFoods.com,1528,Store Operations,Front-End,Float Associates,21239,21231,39700.54,3308.38
+Rowan Rodriguez,Float Associate (Part-Time),Rowan.Rodriguez@FreshPathFoods.com,1528,Store Operations,Front-End,Float Associates,21240,21231,41935.42,3494.62
+Riley Smith,Float Associate (Part-Time),Riley.Smith@FreshPathFoods.com,1528,Store Operations,Front-End,Float Associates,21241,21231,40850.99,3404.25
+Lane Hernandez,Float Associate (Part-Time),Lane.Hernandez@FreshPathFoods.com,1528,Store Operations,Front-End,Float Associates,21242,21231,47953.66,3996.14
+Logan Rodriguez,Float Associate (Part-Time),Logan.Rodriguez@FreshPathFoods.com,1528,Store Operations,Front-End,Float Associates,21243,21231,48938.91,4078.24
+Emery Garcia,Customer Service Associate,Emery.Garcia@FreshPathFoods.com,1528,Store Operations,Front-End,Customer Service,21244,21231,39551.80,3295.98
+Rowan Perez,Customer Service Associate,Rowan.Perez@FreshPathFoods.com,1528,Store Operations,Front-End,Customer Service,21245,21231,47959.04,3996.59
+Shane White,Customer Service Associate,Shane.White@FreshPathFoods.com,1528,Store Operations,Front-End,Customer Service,21247,21231,48962.12,4080.18
+Quinn Robinson,Center Store Lead,Quinn.Robinson@FreshPathFoods.com,1528,Store Operations,Center Store,"",21248,21229,61143.76,5095.31
+Cameron Anderson,Grocery Stocker,Cameron.Anderson@FreshPathFoods.com,1528,Store Operations,Center Store,Grocery Stockers,21249,21248,43654.39,3637.87
+Charlie Sanchez,Grocery Stocker,Charlie.Sanchez@FreshPathFoods.com,1528,Store Operations,Center Store,Grocery Stockers,21250,21248,39118.17,3259.85
+Devin Williams,Grocery Stocker,Devin.Williams@FreshPathFoods.com,1528,Store Operations,Center Store,Grocery Stockers,21251,21248,47361.42,3946.78
+Elliot Jones,Grocery Stocker,Elliot.Jones@FreshPathFoods.com,1528,Store Operations,Center Store,Grocery Stockers,21252,21248,35079.86,2923.32
+Hayden Martinez,Grocery Stocker,Hayden.Martinez@FreshPathFoods.com,1528,Store Operations,Center Store,Grocery Stockers,21253,21248,43472.29,3622.69
+Kendall Martin,Backroom Associate,Kendall.Martin@FreshPathFoods.com,1528,Store Operations,Center Store,Backroom,21254,21248,40088.05,3340.67
+Logan Flores,Online Order Picker,Logan.Flores@FreshPathFoods.com,1528,Store Operations,Center Store,Online Fulfillment,21256,21248,44673.59,3722.80
+Robin Williams,Online Order Picker,Robin.Williams@FreshPathFoods.com,1528,Store Operations,Center Store,Online Fulfillment,21257,21248,47772.27,3981.02
+Hunter Jones,Fresh Foods Lead,Hunter.Jones@FreshPathFoods.com,1528,Store Operations,Fresh Foods,"",21258,21229,70229.88,5852.49
+Reese Young,Fresh Associate,Reese.Young@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Fresh Associates,21259,21258,47797.59,3983.13
+Drew Lopez,Fresh Associate,Drew.Lopez@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Fresh Associates,21260,21258,38968.96,3247.41
+Shane Scott,Fresh Associate,Shane.Scott@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Fresh Associates,21261,21258,42792.53,3566.04
+Drew Davis,Fresh Associate,Drew.Davis@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Fresh Associates,21262,21258,41758.05,3479.84
+Quinn White,Produce / Bakery Specialist,Quinn.White@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Produce & Bakery,21264,21258,92272.49,7689.37
+Drew Martin,Produce / Bakery Specialist,Drew.Martin@FreshPathFoods.com,1528,Store Operations,Fresh Foods,Produce & Bakery,21265,21258,96460.97,8038.41
+Quinn Hill,Store Manager,Quinn.Hill@FreshPathFoods.com,1529,Store Operations,Store Leadership,"",21266,,111636.15,9303.01
+Drew Hernandez,Assistant Manager,Drew.Hernandez@FreshPathFoods.com,1529,Store Operations,Store Leadership,"",21267,21266,82088.40,6840.70
+Corey White,Assistant Manager,Corey.White@FreshPathFoods.com,1529,Store Operations,Store Leadership,"",21268,21266,77140.19,6428.35
+Taylor Garcia,Front-End Lead,Taylor.Garcia@FreshPathFoods.com,1529,Store Operations,Front-End,"",21269,21267,56668.76,4722.40
+Kai Flores,Cashier,Kai.Flores@FreshPathFoods.com,1811,Store Operations,Front-End,Cashiers,32029,32028,36746.68,3062.22
+Reese Rodriguez,Assistant Manager,Reese.Rodriguez@FreshPathFoods.com,1000,Store Operations,Store Leadership,"",579,577,62389.35,5199.11
+Jamie Wright,Front-End Lead,Jamie.Wright@FreshPathFoods.com,1000,Store Operations,Front-End,"",580,578,65740.07,5478.34
+Riley Nguyen,Cashier / Self-Checkout,Riley.Nguyen@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,581,580,43314.84,3609.57
+Kendall Williams,Cashier / Self-Checkout,Kendall.Williams@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,582,580,39931.19,3327.60
+Jordan Garcia,Cashier / Self-Checkout,Jordan.Garcia@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,583,580,45806.51,3817.21
+Parker Anderson,Cashier / Self-Checkout,Parker.Anderson@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,584,580,44656.56,3721.38
+Sam Hill,Cashier / Self-Checkout,Sam.Hill@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,585,580,39992.28,3332.69
+Quinn Wright,Cashier / Self-Checkout,Quinn.Wright@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,587,580,44730.43,3727.54
+Devin Anderson,Cashier / Self-Checkout,Devin.Anderson@FreshPathFoods.com,1000,Store Operations,Front-End,Cashiers & Self-Check,588,580,44561.68,3713.47
+Micah Nguyen,Float Associate (Part-Time),Micah.Nguyen@FreshPathFoods.com,1000,Store Operations,Front-End,Float Associates,589,580,43301.42,3608.45
+Elliot Smith,Float Associate (Part-Time),Elliot.Smith@FreshPathFoods.com,1000,Store Operations,Front-End,Float Associates,590,580,35170.85,2930.90
+Sydney Ramirez,Float Associate (Part-Time),Sydney.Ramirez@FreshPathFoods.com,1000,Store Operations,Front-End,Float Associates,591,580,45447.61,3787.30
+Dakota Moore,Float Associate (Part-Time),Dakota.Moore@FreshPathFoods.com,1000,Store Operations,Front-End,Float Associates,592,580,40640.63,3386.72
+Drew Wilson,Customer Service Associate,Drew.Wilson@FreshPathFoods.com,1000,Store Operations,Front-End,Customer Service,593,580,49139.15,4094.93
+Riley Harris,Customer Service Associate,Riley.Harris@FreshPathFoods.com,1000,Store Operations,Front-End,Customer Service,595,580,43815.42,3651.28
+Jamie Thompson,Center Store Lead,Jamie.Thompson@FreshPathFoods.com,1000,Store Operations,Center Store,"",596,578,61304.55,5108.71
+Ryan Hill,Grocery Stocker,Ryan.Hill@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,597,596,38055.76,3171.31
+Rowan Williams,Grocery Stocker,Rowan.Williams@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,598,596,40105.77,3342.15
+Shawn Wright,Grocery Stocker,Shawn.Wright@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,599,596,42148.52,3512.38
+Avery Harris,Grocery Stocker,Avery.Harris@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,600,596,39440.98,3286.75
+Riley Scott,Grocery Stocker,Riley.Scott@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,601,596,42723.94,3560.33
+Hayden Flores,Grocery Stocker,Hayden.Flores@FreshPathFoods.com,1000,Store Operations,Center Store,Grocery Stockers,602,596,37480.56,3123.38
+Jesse Torres,Backroom Associate,Jesse.Torres@FreshPathFoods.com,1000,Store Operations,Center Store,Backroom,603,596,49665.69,4138.81
+Taylor Anderson,Online Order Picker,Taylor.Anderson@FreshPathFoods.com,1000,Store Operations,Center Store,Online Fulfillment,605,596,48979.16,4081.60
+Hayden Garcia,Online Order Picker,Hayden.Garcia@FreshPathFoods.com,1000,Store Operations,Center Store,Online Fulfillment,606,596,48703.67,4058.64
+Reese Miller,Fresh Foods Lead,Reese.Miller@FreshPathFoods.com,1000,Store Operations,Fresh Foods,"",607,578,68134.01,5677.83
+Skyler Moore,Fresh Associate,Skyler.Moore@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,608,607,45873.65,3822.80
+Shawn White,Fresh Associate,Shawn.White@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,609,607,41540.72,3461.73
+Sydney White,Fresh Associate,Sydney.White@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,610,607,44450.52,3704.21
+Ryan Wilson,Fresh Associate,Ryan.Wilson@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,611,607,40108.64,3342.39
+Corey Hernandez,Fresh Associate,Corey.Hernandez@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,613,607,43673.45,3639.45
+Hunter Thomas,Fresh Associate,Hunter.Thomas@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Fresh Associates,614,607,42471.95,3539.33
+Sydney Robinson,Produce / Bakery Specialist,Sydney.Robinson@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Produce & Bakery,615,607,93181.45,7765.12
+Skyler Moore,Produce / Bakery Specialist,Skyler.Moore@FreshPathFoods.com,1000,Store Operations,Fresh Foods,Produce & Bakery,616,607,81466.42,6788.87
+Payton Anderson,Store Manager,Payton.Anderson@FreshPathFoods.com,1001,Store Operations,Store Leadership,"",617,,101513.10,8459.43
+Emery Brown,Assistant Manager,Emery.Brown@FreshPathFoods.com,1001,Store Operations,Store Leadership,"",618,617,62516.94,5209.74
+Reese Williams,Assistant Manager,Reese.Williams@FreshPathFoods.com,1001,Store Operations,Store Leadership,"",619,617,61568.29,5130.69
+Emery Sanchez,Assistant Manager,Emery.Sanchez@FreshPathFoods.com,1001,Store Operations,Store Leadership,"",620,617,67603.71,5633.64
+Elliot Jones,Front-End Manager,Elliot.Jones@FreshPathFoods.com,1001,Store Operations,Front-End,"",621,618,114454.81,9537.90
+Emery Wilson,Cashier / Self-Checkout,Emery.Wilson@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,623,621,47193.93,3932.83
+Charlie Sanchez,Cashier / Self-Checkout,Charlie.Sanchez@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,624,621,35583.11,2965.26
+Shawn Martinez,Cashier / Self-Checkout,Shawn.Martinez@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,625,621,44884.14,3740.34
+Rowan Rodriguez,Cashier / Self-Checkout,Rowan.Rodriguez@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,626,621,39088.37,3257.36
+Blake Scott,Cashier / Self-Checkout,Blake.Scott@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,627,621,48073.19,4006.10
+Hunter Taylor,Cashier / Self-Checkout,Hunter.Taylor@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,628,621,42274.88,3522.91
+Jesse Anderson,Cashier / Self-Checkout,Jesse.Anderson@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,631,621,40729.37,3394.11
+Cameron Allen,Cashier / Self-Checkout,Cameron.Allen@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,632,621,43464.52,3622.04
+Charlie Garcia,Cashier / Self-Checkout,Charlie.Garcia@FreshPathFoods.com,1001,Store Operations,Front-End,Cashiers & Self-Check,633,621,36717.99,3059.83
+Morgan Davis,Float Associate (Part-Time),Morgan.Davis@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,634,621,49954.86,4162.90
+Drew Hernandez,Float Associate (Part-Time),Drew.Hernandez@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,635,621,41383.34,3448.61
+Kendall Hill,Float Associate (Part-Time),Kendall.Hill@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,636,621,40223.46,3351.96
+Casey Harris,Float Associate (Part-Time),Casey.Harris@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,637,621,45653.15,3804.43
+Skyler Hill,Float Associate (Part-Time),Skyler.Hill@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,638,621,40458.49,3371.54
+Shawn King,Float Associate (Part-Time),Shawn.King@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,639,621,47499.11,3958.26
+Alex Davis,Float Associate (Part-Time),Alex.Davis@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,641,621,45793.38,3816.12
+Hunter Moore,Float Associate (Part-Time),Hunter.Moore@FreshPathFoods.com,1001,Store Operations,Front-End,Float Associates,642,621,36611.80,3050.98
+Dakota Davis,Customer Service Associate,Dakota.Davis@FreshPathFoods.com,1001,Store Operations,Front-End,Customer Service,643,621,47691.79,3974.32
+Hayden Ramirez,Customer Service Associate,Hayden.Ramirez@FreshPathFoods.com,1001,Store Operations,Front-End,Customer Service,644,621,46035.77,3836.31
+Sydney Robinson,Customer Service Associate,Sydney.Robinson@FreshPathFoods.com,1001,Store Operations,Front-End,Customer Service,645,621,38175.75,3181.31
+Alex Taylor,Center Store Manager,Alex.Taylor@FreshPathFoods.com,1001,Store Operations,Center Store,"",646,618,91537.87,7628.16
+Sam Lopez,Grocery Stocker,Sam.Lopez@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,647,646,39744.39,3312.03
+Sam Miller,Grocery Stocker,Sam.Miller@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,648,646,49641.06,4136.76
+Corey Gonzalez,Grocery Stocker,Corey.Gonzalez@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,650,646,41841.91,3486.83
+Drew White,Grocery Stocker,Drew.White@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,651,646,35450.30,2954.19
+Sydney Wright,Grocery Stocker,Sydney.Wright@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,652,646,40958.41,3413.20
+Jess Smith,Grocery Stocker,Jess.Smith@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,653,646,43569.80,3630.82
+Corey Lee,Grocery Stocker,Corey.Lee@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,654,646,49296.87,4108.07
+Charlie Johnson,Grocery Stocker,Charlie.Johnson@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,655,646,42751.04,3562.59
+Avery White,Grocery Stocker,Avery.White@FreshPathFoods.com,1001,Store Operations,Center Store,Grocery Stockers,656,646,47286.61,3940.55
+Morgan Thomas,Backroom Associate,Morgan.Thomas@FreshPathFoods.com,1001,Store Operations,Center Store,Backroom,658,646,35611.78,2967.65
+Lane Garcia,Backroom Associate,Lane.Garcia@FreshPathFoods.com,1001,Store Operations,Center Store,Backroom,659,646,39725.12,3310.43
+Riley Young,Backroom Associate,Riley.Young@FreshPathFoods.com,1001,Store Operations,Center Store,Backroom,660,646,43633.24,3636.10
+Casey Wright,Online Order Picker / Curbside,Casey.Wright@FreshPathFoods.com,1001,Store Operations,Center Store,Online Fulfillment,661,646,49258.91,4104.91
+Cameron Rodriguez,Online Order Picker / Curbside,Cameron.Rodriguez@FreshPathFoods.com,1001,Store Operations,Center Store,Online Fulfillment,662,646,47886.96,3990.58
+Robin Scott,Online Order Picker / Curbside,Robin.Scott@FreshPathFoods.com,1001,Store Operations,Center Store,Online Fulfillment,663,646,38425.33,3202.11
+Jess Hill,Online Order Picker / Curbside,Jess.Hill@FreshPathFoods.com,1001,Store Operations,Center Store,Online Fulfillment,665,646,38017.59,3168.13
+Kendall Wilson,Fresh Foods Manager,Kendall.Wilson@FreshPathFoods.com,1001,Store Operations,Fresh Foods,"",666,618,165349.93,13779.16
+Hunter Gonzalez,Fresh Associate,Hunter.Gonzalez@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,667,666,47789.99,3982.50
+Kai Sanchez,Fresh Associate,Kai.Sanchez@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,668,666,46623.25,3885.27
+Jesse Lewis,Fresh Associate,Jesse.Lewis@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,669,666,40891.03,3407.59
+Jess Lewis,Fresh Associate,Jess.Lewis@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,670,666,42565.71,3547.14
+Avery Thomas,Fresh Associate,Avery.Thomas@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,671,666,41964.98,3497.08
+Reese Jones,Fresh Associate,Reese.Jones@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,672,666,38800.97,3233.41
+Dakota Johnson,Fresh Associate,Dakota.Johnson@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Fresh Associates,673,666,42575.42,3547.95
+Reese Nguyen,Produce / Bakery Specialist,Reese.Nguyen@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Produce & Bakery,675,666,75272.41,6272.70
+Reese Smith,Produce / Bakery Specialist,Reese.Smith@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Produce & Bakery,676,666,105463.58,8788.63
+Casey Brown,Meat & Seafood Specialist,Casey.Brown@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Meat & Seafood,677,666,100067.19,8338.93
+Reese Jones,Meat & Seafood Specialist,Reese.Jones@FreshPathFoods.com,1001,Store Operations,Fresh Foods,Meat & Seafood,678,666,86914.74,7242.90
+Taylor Perez,Night Ops Lead,Taylor.Perez@FreshPathFoods.com,1001,Store Operations,Night Operations,"",679,618,67928.76,5660.73
+Casey Allen,Overnight Stocker,Casey.Allen@FreshPathFoods.com,1001,Store Operations,Night Operations,Overnight Stockers,680,679,40549.98,3379.17
+Charlie Gonzalez,Float Associate (Part-Time),Charlie.Gonzalez@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47115,47098,38978.88,3248.24
+Charlie Wilson,Overnight Stocker,Charlie.Wilson@FreshPathFoods.com,1001,Store Operations,Night Operations,Overnight Stockers,682,679,46762.81,3896.90
+Lane Torres,Receiving Clerk,Lane.Torres@FreshPathFoods.com,1001,Store Operations,Night Operations,Receiving Clerks,684,679,45839.18,3819.93
+Robin Thomas,Store Manager,Robin.Thomas@FreshPathFoods.com,1002,Store Operations,Store Leadership,"",685,,94202.70,7850.22
+Robin Clark,Assistant Manager,Robin.Clark@FreshPathFoods.com,1002,Store Operations,Store Leadership,"",686,685,70139.10,5844.92
+Quinn Miller,Assistant Manager,Quinn.Miller@FreshPathFoods.com,1002,Store Operations,Store Leadership,"",687,685,74095.36,6174.61
+Jamie Ramirez,Front-End Lead,Jamie.Ramirez@FreshPathFoods.com,1002,Store Operations,Front-End,"",688,686,63269.82,5272.48
+Ryan Ramirez,Cashier / Self-Checkout,Ryan.Ramirez@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,689,688,46324.10,3860.34
+Devin Robinson,Cashier / Self-Checkout,Devin.Robinson@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,690,688,39940.30,3328.36
+Morgan Miller,Cashier / Self-Checkout,Morgan.Miller@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,691,688,37073.48,3089.46
+Dakota Miller,Cashier / Self-Checkout,Dakota.Miller@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,693,688,49698.72,4141.56
+Blake Gonzalez,Cashier / Self-Checkout,Blake.Gonzalez@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,694,688,38388.22,3199.02
+Quinn Wright,Cashier / Self-Checkout,Quinn.Wright@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,695,688,44182.38,3681.86
+Micah Rodriguez,Cashier / Self-Checkout,Micah.Rodriguez@FreshPathFoods.com,1002,Store Operations,Front-End,Cashiers & Self-Check,696,688,41494.60,3457.88
+Kendall Lopez,Float Associate (Part-Time),Kendall.Lopez@FreshPathFoods.com,1002,Store Operations,Front-End,Float Associates,697,688,36065.37,3005.45
+Elliot Robinson,Float Associate (Part-Time),Elliot.Robinson@FreshPathFoods.com,1002,Store Operations,Front-End,Float Associates,698,688,42318.15,3526.51
+Blake Jones,Float Associate (Part-Time),Blake.Jones@FreshPathFoods.com,1002,Store Operations,Front-End,Float Associates,699,688,45532.46,3794.37
+Micah Scott,Float Associate (Part-Time),Micah.Scott@FreshPathFoods.com,1002,Store Operations,Front-End,Float Associates,700,688,42698.30,3558.19
+Jamie Brown,Float Associate (Part-Time),Jamie.Brown@FreshPathFoods.com,1002,Store Operations,Front-End,Float Associates,701,688,48081.59,4006.80
+Riley Thomas,Customer Service Associate,Riley.Thomas@FreshPathFoods.com,1002,Store Operations,Front-End,Customer Service,703,688,36293.74,3024.48
+Sydney Clark,Customer Service Associate,Sydney.Clark@FreshPathFoods.com,1002,Store Operations,Front-End,Customer Service,704,688,49048.48,4087.37
+Charlie Walker,Center Store Lead,Charlie.Walker@FreshPathFoods.com,1002,Store Operations,Center Store,"",705,686,64454.91,5371.24
+Parker Sanchez,Grocery Stocker,Parker.Sanchez@FreshPathFoods.com,1002,Store Operations,Center Store,Grocery Stockers,706,705,43646.08,3637.17
+Morgan Hernandez,Grocery Stocker,Morgan.Hernandez@FreshPathFoods.com,1002,Store Operations,Center Store,Grocery Stockers,707,705,46880.05,3906.67
+Skyler Smith,Grocery Stocker,Skyler.Smith@FreshPathFoods.com,1002,Store Operations,Center Store,Grocery Stockers,708,705,39864.70,3322.06
+Skyler Taylor,Grocery Stocker,Skyler.Taylor@FreshPathFoods.com,1002,Store Operations,Center Store,Grocery Stockers,709,705,45742.47,3811.87
+Shawn Jackson,Grocery Stocker,Shawn.Jackson@FreshPathFoods.com,1002,Store Operations,Center Store,Grocery Stockers,710,705,37031.28,3085.94
+Charlie Martinez,Backroom Associate,Charlie.Martinez@FreshPathFoods.com,1002,Store Operations,Center Store,Backroom,712,705,37170.66,3097.56
+Quinn Jackson,Online Order Picker,Quinn.Jackson@FreshPathFoods.com,1002,Store Operations,Center Store,Online Fulfillment,713,705,47168.46,3930.70
+Parker Brown,Online Order Picker,Parker.Brown@FreshPathFoods.com,1002,Store Operations,Center Store,Online Fulfillment,714,705,38339.74,3194.98
+Shane Wright,Online Order Picker,Shane.Wright@FreshPathFoods.com,1002,Store Operations,Center Store,Online Fulfillment,715,705,45761.05,3813.42
+Morgan Lee,Online Order Picker,Morgan.Lee@FreshPathFoods.com,1002,Store Operations,Center Store,Online Fulfillment,716,705,49149.48,4095.79
+Morgan Brown,Online Order Picker,Morgan.Brown@FreshPathFoods.com,1002,Store Operations,Center Store,Online Fulfillment,717,705,42916.58,3576.38
+Shane Walker,Fresh Foods Lead,Shane.Walker@FreshPathFoods.com,1002,Store Operations,Fresh Foods,"",718,686,68500.73,5708.39
+Sam King,Fresh Associate,Sam.King@FreshPathFoods.com,1002,Store Operations,Fresh Foods,Fresh Associates,719,718,41915.50,3492.96
+Sam Garcia,Fresh Associate,Sam.Garcia@FreshPathFoods.com,1002,Store Operations,Fresh Foods,Fresh Associates,721,718,42134.83,3511.24
+Logan Jones,Fresh Associate,Logan.Jones@FreshPathFoods.com,1002,Store Operations,Fresh Foods,Fresh Associates,722,718,44042.11,3670.18
+Corey Jones,Produce / Bakery Specialist,Corey.Jones@FreshPathFoods.com,1002,Store Operations,Fresh Foods,Produce & Bakery,723,718,109439.66,9119.97
+Blake Sanchez,Produce / Bakery Specialist,Blake.Sanchez@FreshPathFoods.com,1002,Store Operations,Fresh Foods,Produce & Bakery,724,718,107510.58,8959.22
+Avery Torres,Store Manager,Avery.Torres@FreshPathFoods.com,1003,Store Operations,Store Leadership,"",725,,123796.88,10316.41
+Blake Nguyen,Assistant Manager,Blake.Nguyen@FreshPathFoods.com,1003,Store Operations,Store Leadership,"",726,725,86673.92,7222.83
+Corey Williams,Assistant Manager,Corey.Williams@FreshPathFoods.com,1003,Store Operations,Store Leadership,"",727,725,74035.48,6169.62
+Riley Clark,Front-End Lead,Riley.Clark@FreshPathFoods.com,1003,Store Operations,Front-End,"",728,726,71436.11,5953.01
+Jess Lee,Cashier / Self-Checkout,Jess.Lee@FreshPathFoods.com,1003,Store Operations,Front-End,Cashiers & Self-Check,730,728,40894.26,3407.86
+Rowan Wilson,Cashier / Self-Checkout,Rowan.Wilson@FreshPathFoods.com,1003,Store Operations,Front-End,Cashiers & Self-Check,731,728,49426.44,4118.87
+Emery Thomas,Cashier / Self-Checkout,Emery.Thomas@FreshPathFoods.com,1003,Store Operations,Front-End,Cashiers & Self-Check,732,728,41236.79,3436.40
+Shane Rodriguez,Float Associate (Part-Time),Shane.Rodriguez@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47116,47098,36157.57,3013.13
+Cameron Martin,Cashier / Self-Checkout,Cameron.Martin@FreshPathFoods.com,1003,Store Operations,Front-End,Cashiers & Self-Check,734,728,45647.07,3803.92
+Casey Smith,Float Associate (Part-Time),Casey.Smith@FreshPathFoods.com,1003,Store Operations,Front-End,Float Associates,736,728,38669.24,3222.44
+Shawn Flores,Float Associate (Part-Time),Shawn.Flores@FreshPathFoods.com,1003,Store Operations,Front-End,Float Associates,737,728,46191.96,3849.33
+Lane Miller,Float Associate (Part-Time),Lane.Miller@FreshPathFoods.com,1003,Store Operations,Front-End,Float Associates,738,728,42812.23,3567.69
+Casey Wright,Customer Service Associate,Casey.Wright@FreshPathFoods.com,1003,Store Operations,Front-End,Customer Service,739,728,39028.36,3252.36
+Parker Allen,Customer Service Associate,Parker.Allen@FreshPathFoods.com,1003,Store Operations,Front-End,Customer Service,740,728,46649.10,3887.42
+Rowan Rodriguez,Customer Service Associate,Rowan.Rodriguez@FreshPathFoods.com,1003,Store Operations,Front-End,Customer Service,741,728,43283.33,3606.94
+Ryan Jones,Customer Service Associate,Ryan.Jones@FreshPathFoods.com,1003,Store Operations,Front-End,Customer Service,742,728,44914.61,3742.88
+Blake White,Center Store Lead,Blake.White@FreshPathFoods.com,1003,Store Operations,Center Store,"",743,726,63072.53,5256.04
+Micah Wright,Grocery Stocker,Micah.Wright@FreshPathFoods.com,1003,Store Operations,Center Store,Grocery Stockers,745,743,44260.31,3688.36
+Kai Flores,Grocery Stocker,Kai.Flores@FreshPathFoods.com,1003,Store Operations,Center Store,Grocery Stockers,746,743,41073.66,3422.80
+Jess Smith,Grocery Stocker,Jess.Smith@FreshPathFoods.com,1003,Store Operations,Center Store,Grocery Stockers,747,743,37975.59,3164.63
+Payton Martin,Grocery Stocker,Payton.Martin@FreshPathFoods.com,1003,Store Operations,Center Store,Grocery Stockers,748,743,49424.61,4118.72
+Jamie Rodriguez,Backroom Associate,Jamie.Rodriguez@FreshPathFoods.com,1003,Store Operations,Center Store,Backroom,749,743,42672.01,3556.00
+Rowan Davis,Backroom Associate,Rowan.Davis@FreshPathFoods.com,1003,Store Operations,Center Store,Backroom,750,743,46008.81,3834.07
+Jamie Scott,Online Order Picker,Jamie.Scott@FreshPathFoods.com,1003,Store Operations,Center Store,Online Fulfillment,751,743,41165.71,3430.48
+Drew Moore,Online Order Picker,Drew.Moore@FreshPathFoods.com,1003,Store Operations,Center Store,Online Fulfillment,752,743,40326.98,3360.58
+Hayden Hill,Fresh Foods Lead,Hayden.Hill@FreshPathFoods.com,1003,Store Operations,Fresh Foods,"",753,726,65179.11,5431.59
+Parker Taylor,Fresh Associate,Parker.Taylor@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Fresh Associates,755,753,43162.70,3596.89
+Sam Young,Fresh Associate,Sam.Young@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Fresh Associates,756,753,43152.05,3596.00
+Rowan Brown,Fresh Associate,Rowan.Brown@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Fresh Associates,757,753,42457.31,3538.11
+Riley Ramirez,Fresh Associate,Riley.Ramirez@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Fresh Associates,758,753,37021.79,3085.15
+Elliot Williams,Fresh Associate,Elliot.Williams@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Fresh Associates,759,753,42441.13,3536.76
+Alex Perez,Produce / Bakery Specialist,Alex.Perez@FreshPathFoods.com,1003,Store Operations,Fresh Foods,Produce & Bakery,760,753,76764.16,6397.01
+Sydney Lewis,Store Manager,Sydney.Lewis@FreshPathFoods.com,1004,Store Operations,Store Leadership,"",762,,126969.06,10580.76
+Payton Ramirez,Assistant Manager,Payton.Ramirez@FreshPathFoods.com,1004,Store Operations,Store Leadership,"",763,762,78148.50,6512.38
+Payton Smith,Front-End Lead,Payton.Smith@FreshPathFoods.com,1004,Store Operations,Front-End,"",764,763,71487.25,5957.27
+Avery Jones,Cashier,Avery.Jones@FreshPathFoods.com,1004,Store Operations,Front-End,Cashiers,765,764,41026.91,3418.91
+Drew Wright,Cashier,Drew.Wright@FreshPathFoods.com,1004,Store Operations,Front-End,Cashiers,766,764,48634.71,4052.89
+Taylor White,Cashier,Taylor.White@FreshPathFoods.com,1004,Store Operations,Front-End,Cashiers,767,764,44568.96,3714.08
+Shane Scott,Float Associate (Part-Time),Shane.Scott@FreshPathFoods.com,1004,Store Operations,Front-End,Float Associates,768,764,46537.55,3878.13
+Drew Ramirez,Float Associate (Part-Time),Drew.Ramirez@FreshPathFoods.com,1004,Store Operations,Front-End,Float Associates,769,764,40528.44,3377.37
+Kai White,Customer Service Associate,Kai.White@FreshPathFoods.com,1004,Store Operations,Front-End,Customer Service,771,764,47306.92,3942.24
+Taylor Thompson,Center Store Lead,Taylor.Thompson@FreshPathFoods.com,1004,Store Operations,Center Store,"",772,763,76348.71,6362.39
+Parker Thomas,Grocery Stocker,Parker.Thomas@FreshPathFoods.com,1004,Store Operations,Center Store,Grocery Stockers,773,772,37582.91,3131.91
+Jamie Thompson,Grocery Stocker,Jamie.Thompson@FreshPathFoods.com,1004,Store Operations,Center Store,Grocery Stockers,774,772,39064.45,3255.37
+Payton Clark,Grocery Stocker,Payton.Clark@FreshPathFoods.com,1004,Store Operations,Center Store,Grocery Stockers,775,772,39284.40,3273.70
+Drew Thomas,Grocery Stocker,Drew.Thomas@FreshPathFoods.com,1004,Store Operations,Center Store,Grocery Stockers,776,772,39063.64,3255.30
+Sydney Lopez,Online Order Picker,Sydney.Lopez@FreshPathFoods.com,1004,Store Operations,Center Store,Online Fulfillment,777,772,47831.12,3985.93
+Devin Johnson,Online Order Picker,Devin.Johnson@FreshPathFoods.com,1004,Store Operations,Center Store,Online Fulfillment,778,772,35478.27,2956.52
+Logan Perez,Online Order Picker,Logan.Perez@FreshPathFoods.com,1004,Store Operations,Center Store,Online Fulfillment,779,772,36141.50,3011.79
+Devin Thomas,Fresh Foods Lead,Devin.Thomas@FreshPathFoods.com,1004,Store Operations,Fresh Foods,"",780,763,61847.87,5153.99
+Jamie Harris,Fresh Associate,Jamie.Harris@FreshPathFoods.com,1004,Store Operations,Fresh Foods,Fresh Associates,782,780,38477.89,3206.49
+Taylor Walker,Fresh Associate,Taylor.Walker@FreshPathFoods.com,1004,Store Operations,Fresh Foods,Fresh Associates,783,780,46969.15,3914.10
+Reese Gonzalez,Store Manager,Reese.Gonzalez@FreshPathFoods.com,1005,Store Operations,Store Leadership,"",784,,110340.70,9195.06
+Shawn Thompson,Assistant Manager,Shawn.Thompson@FreshPathFoods.com,1005,Store Operations,Store Leadership,"",785,784,60173.12,5014.43
+Skyler Harris,Float Associate (Part-Time),Skyler.Harris@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47117,47098,45814.86,3817.90
+Reese Johnson,Cashier,Reese.Johnson@FreshPathFoods.com,1005,Store Operations,Front-End,Cashiers,787,786,41118.27,3426.52
+Quinn Sanchez,Cashier,Quinn.Sanchez@FreshPathFoods.com,1005,Store Operations,Front-End,Cashiers,788,786,36709.18,3059.10
+Dakota Moore,Cashier,Dakota.Moore@FreshPathFoods.com,1005,Store Operations,Front-End,Cashiers,789,786,45142.13,3761.84
+Casey Moore,Cashier,Casey.Moore@FreshPathFoods.com,1005,Store Operations,Front-End,Cashiers,790,786,45531.46,3794.29
+Adrian Wright,Float Associate (Part-Time),Adrian.Wright@FreshPathFoods.com,1005,Store Operations,Front-End,Float Associates,792,786,45927.06,3827.25
+Dakota Johnson,Float Associate (Part-Time),Dakota.Johnson@FreshPathFoods.com,1005,Store Operations,Front-End,Float Associates,793,786,35000.79,2916.73
+Avery Taylor,Float Associate (Part-Time),Avery.Taylor@FreshPathFoods.com,1005,Store Operations,Front-End,Float Associates,794,786,49308.81,4109.07
+Logan Nguyen,Float Associate (Part-Time),Logan.Nguyen@FreshPathFoods.com,1005,Store Operations,Front-End,Float Associates,795,786,47213.13,3934.43
+Rowan Williams,Customer Service Associate,Rowan.Williams@FreshPathFoods.com,1005,Store Operations,Front-End,Customer Service,796,786,48559.73,4046.64
+Jamie Hill,Customer Service Associate,Jamie.Hill@FreshPathFoods.com,1005,Store Operations,Front-End,Customer Service,797,786,35234.65,2936.22
+Emery Ramirez,Grocery Stocker,Emery.Ramirez@FreshPathFoods.com,1005,Store Operations,Center Store,Grocery Stockers,799,798,47146.83,3928.90
+Corey Allen,Grocery Stocker,Corey.Allen@FreshPathFoods.com,1005,Store Operations,Center Store,Grocery Stockers,800,798,47558.29,3963.19
+Avery Harris,Grocery Stocker,Avery.Harris@FreshPathFoods.com,1005,Store Operations,Center Store,Grocery Stockers,801,798,36399.31,3033.28
+Lane Gonzalez,Grocery Stocker,Lane.Gonzalez@FreshPathFoods.com,1005,Store Operations,Center Store,Grocery Stockers,802,798,46081.67,3840.14
+Rowan Williams,Online Order Picker,Rowan.Williams@FreshPathFoods.com,1005,Store Operations,Center Store,Online Fulfillment,803,798,49398.75,4116.56
+Kendall Smith,Online Order Picker,Kendall.Smith@FreshPathFoods.com,1005,Store Operations,Center Store,Online Fulfillment,804,798,45178.21,3764.85
+Jess Wright,Fresh Foods Lead,Jess.Wright@FreshPathFoods.com,1005,Store Operations,Fresh Foods,"",805,785,69264.04,5772.00
+Kendall Jones,Fresh Associate,Kendall.Jones@FreshPathFoods.com,1005,Store Operations,Fresh Foods,Fresh Associates,807,805,41644.06,3470.34
+Dakota Flores,Fresh Associate,Dakota.Flores@FreshPathFoods.com,1005,Store Operations,Fresh Foods,Fresh Associates,808,805,43989.40,3665.78
+Emery Davis,Fresh Associate,Emery.Davis@FreshPathFoods.com,1005,Store Operations,Fresh Foods,Fresh Associates,809,805,42145.07,3512.09
+Kai Allen,Store Manager,Kai.Allen@FreshPathFoods.com,1006,Store Operations,Store Leadership,"",810,,126978.08,10581.51
+Kai Clark,Assistant Manager,Kai.Clark@FreshPathFoods.com,1006,Store Operations,Store Leadership,"",811,810,62282.54,5190.21
+Emery Sanchez,Front-End Lead,Emery.Sanchez@FreshPathFoods.com,1006,Store Operations,Front-End,"",812,811,67527.99,5627.33
+Hayden Scott,Cashier,Hayden.Scott@FreshPathFoods.com,1006,Store Operations,Front-End,Cashiers,813,812,45304.29,3775.36
+Cameron Gonzalez,Cashier,Cameron.Gonzalez@FreshPathFoods.com,1006,Store Operations,Front-End,Cashiers,814,812,46878.60,3906.55
+Logan Flores,Cashier,Logan.Flores@FreshPathFoods.com,1006,Store Operations,Front-End,Cashiers,816,812,48633.77,4052.81
+Lane Martin,Cashier,Lane.Martin@FreshPathFoods.com,1006,Store Operations,Front-End,Cashiers,817,812,49129.87,4094.16
+Adrian Scott,Float Associate (Part-Time),Adrian.Scott@FreshPathFoods.com,1006,Store Operations,Front-End,Float Associates,818,812,35964.79,2997.07
+Alex Martin,Float Associate (Part-Time),Alex.Martin@FreshPathFoods.com,1006,Store Operations,Front-End,Float Associates,819,812,41035.56,3419.63
+Hayden Wilson,Float Associate (Part-Time),Hayden.Wilson@FreshPathFoods.com,1006,Store Operations,Front-End,Float Associates,820,812,35351.89,2945.99
+Corey Lee,Customer Service Associate,Corey.Lee@FreshPathFoods.com,1006,Store Operations,Front-End,Customer Service,822,812,43053.02,3587.75
+Shawn Lewis,Customer Service Associate,Shawn.Lewis@FreshPathFoods.com,1006,Store Operations,Front-End,Customer Service,823,812,48661.92,4055.16
+Micah Wilson,Center Store Lead,Micah.Wilson@FreshPathFoods.com,1006,Store Operations,Center Store,"",824,811,76163.86,6346.99
+Sam Walker,Grocery Stocker,Sam.Walker@FreshPathFoods.com,1006,Store Operations,Center Store,Grocery Stockers,825,824,36912.50,3076.04
+Sydney Garcia,Grocery Stocker,Sydney.Garcia@FreshPathFoods.com,1006,Store Operations,Center Store,Grocery Stockers,826,824,36395.46,3032.96
+Hayden Allen,Online Order Picker,Hayden.Allen@FreshPathFoods.com,1006,Store Operations,Center Store,Online Fulfillment,827,824,43839.01,3653.25
+Dakota Garcia,Online Order Picker,Dakota.Garcia@FreshPathFoods.com,1006,Store Operations,Center Store,Online Fulfillment,828,824,42981.77,3581.81
+Blake Martin,Online Order Picker,Blake.Martin@FreshPathFoods.com,1006,Store Operations,Center Store,Online Fulfillment,829,824,38995.66,3249.64
+Reese Gonzalez,Fresh Foods Lead,Reese.Gonzalez@FreshPathFoods.com,1006,Store Operations,Fresh Foods,"",830,811,77486.33,6457.19
+Taylor Thomas,Fresh Associate,Taylor.Thomas@FreshPathFoods.com,1006,Store Operations,Fresh Foods,Fresh Associates,832,830,41039.17,3419.93
+Robin Flores,Store Manager,Robin.Flores@FreshPathFoods.com,1007,Store Operations,Store Leadership,"",833,,125063.62,10421.97
+Casey Robinson,Assistant Manager,Casey.Robinson@FreshPathFoods.com,1007,Store Operations,Store Leadership,"",834,833,71518.47,5959.87
+Devin Torres,Assistant Manager,Devin.Torres@FreshPathFoods.com,1007,Store Operations,Store Leadership,"",835,833,82104.50,6842.04
+Quinn Harris,Assistant Manager,Quinn.Harris@FreshPathFoods.com,1007,Store Operations,Store Leadership,"",836,833,74278.27,6189.86
+Charlie Sanchez,Front-End Manager,Charlie.Sanchez@FreshPathFoods.com,1007,Store Operations,Front-End,"",837,834,117354.99,9779.58
+Alex Miller,Cashier / Self-Checkout,Alex.Miller@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,839,837,41811.45,3484.29
+Kendall Nguyen,Float Associate (Part-Time),Kendall.Nguyen@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47118,47098,47421.96,3951.83
+Logan King,Cashier / Self-Checkout,Logan.King@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,841,837,40507.61,3375.63
+Shawn Brown,Cashier / Self-Checkout,Shawn.Brown@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,842,837,35283.21,2940.27
+Payton Thomas,Cashier / Self-Checkout,Payton.Thomas@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,843,837,36507.96,3042.33
+Cameron Robinson,Cashier / Self-Checkout,Cameron.Robinson@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,845,837,45349.47,3779.12
+Jess Scott,Cashier / Self-Checkout,Jess.Scott@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,846,837,40021.03,3335.09
+Corey Lee,Cashier / Self-Checkout,Corey.Lee@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,847,837,45432.33,3786.03
+Micah Flores,Cashier / Self-Checkout,Micah.Flores@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,848,837,45479.53,3789.96
+Sam Ramirez,Cashier / Self-Checkout,Sam.Ramirez@FreshPathFoods.com,1007,Store Operations,Front-End,Cashiers & Self-Check,849,837,45559.04,3796.59
+Payton Lewis,Float Associate (Part-Time),Payton.Lewis@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,850,837,42387.83,3532.32
+Sydney Walker,Float Associate (Part-Time),Sydney.Walker@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,851,837,48723.29,4060.27
+Micah Taylor,Float Associate (Part-Time),Micah.Taylor@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,852,837,42337.95,3528.16
+Jess Young,Float Associate (Part-Time),Jess.Young@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,854,837,37990.71,3165.89
+Blake Moore,Float Associate (Part-Time),Blake.Moore@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,855,837,39614.83,3301.24
+Micah Jones,Float Associate (Part-Time),Micah.Jones@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,856,837,35635.02,2969.58
+Hayden Thomas,Float Associate (Part-Time),Hayden.Thomas@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,857,837,44503.03,3708.59
+Elliot Perez,Float Associate (Part-Time),Elliot.Perez@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,858,837,38728.04,3227.34
+Emery Wright,Float Associate (Part-Time),Emery.Wright@FreshPathFoods.com,1007,Store Operations,Front-End,Float Associates,859,837,39562.33,3296.86
+Riley Rodriguez,Customer Service Associate,Riley.Rodriguez@FreshPathFoods.com,1007,Store Operations,Front-End,Customer Service,860,837,46562.22,3880.18
+Drew Anderson,Customer Service Associate,Drew.Anderson@FreshPathFoods.com,1007,Store Operations,Front-End,Customer Service,861,837,39908.32,3325.69
+Parker Jones,Center Store Manager,Parker.Jones@FreshPathFoods.com,1007,Store Operations,Center Store,"",863,834,92607.60,7717.30
+Devin Clark,Grocery Stocker,Devin.Clark@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,864,863,46622.88,3885.24
+Dakota Wright,Grocery Stocker,Dakota.Wright@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,865,863,36945.59,3078.80
+Shawn Clark,Grocery Stocker,Shawn.Clark@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,866,863,41806.31,3483.86
+Morgan Wilson,Grocery Stocker,Morgan.Wilson@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,867,863,42603.95,3550.33
+Devin Harris,Grocery Stocker,Devin.Harris@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,868,863,45310.85,3775.90
+Shane Johnson,Grocery Stocker,Shane.Johnson@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,869,863,44499.25,3708.27
+Lane Harris,Grocery Stocker,Lane.Harris@FreshPathFoods.com,1007,Store Operations,Center Store,Grocery Stockers,870,863,47160.81,3930.07
+Ryan Martin,Backroom Associate,Ryan.Martin@FreshPathFoods.com,1007,Store Operations,Center Store,Backroom,872,863,39446.61,3287.22
+Skyler Clark,Backroom Associate,Skyler.Clark@FreshPathFoods.com,1007,Store Operations,Center Store,Backroom,873,863,39202.01,3266.83
+Hunter Wright,Backroom Associate,Hunter.Wright@FreshPathFoods.com,1007,Store Operations,Center Store,Backroom,874,863,37190.25,3099.19
+Corey Anderson,Backroom Associate,Corey.Anderson@FreshPathFoods.com,1007,Store Operations,Center Store,Backroom,875,863,39337.67,3278.14
+Charlie Anderson,Online Order Picker / Curbside,Charlie.Anderson@FreshPathFoods.com,1007,Store Operations,Center Store,Online Fulfillment,876,863,39646.48,3303.87
+Elliot Ramirez,Online Order Picker / Curbside,Elliot.Ramirez@FreshPathFoods.com,1007,Store Operations,Center Store,Online Fulfillment,877,863,42828.27,3569.02
+Skyler Perez,Online Order Picker / Curbside,Skyler.Perez@FreshPathFoods.com,1007,Store Operations,Center Store,Online Fulfillment,879,863,40716.51,3393.04
+Adrian Hernandez,Fresh Foods Manager,Adrian.Hernandez@FreshPathFoods.com,1007,Store Operations,Fresh Foods,"",880,834,153168.21,12764.02
+Shawn Rodriguez,Fresh Associate,Shawn.Rodriguez@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,881,880,40042.48,3336.87
+Hunter Johnson,Fresh Associate,Hunter.Johnson@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,882,880,39354.26,3279.52
+Adrian Nguyen,Fresh Associate,Adrian.Nguyen@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,883,880,43117.82,3593.15
+Lane Johnson,Fresh Associate,Lane.Johnson@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,884,880,35355.75,2946.31
+Riley Ramirez,Fresh Associate,Riley.Ramirez@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,885,880,36196.84,3016.40
+Cameron Robinson,Fresh Associate,Cameron.Robinson@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,886,880,41269.54,3439.13
+Logan Brown,Fresh Associate,Logan.Brown@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,887,880,49143.69,4095.31
+Rowan Harris,Fresh Associate,Rowan.Harris@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Fresh Associates,888,880,45822.68,3818.56
+Shawn Lee,Produce / Bakery Specialist,Shawn.Lee@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Produce & Bakery,890,880,103852.72,8654.39
+Jesse Flores,Float Associate (Part-Time),Jesse.Flores@FreshPathFoods.com,2197,Store Operations,Front-End,Float Associates,47119,47098,42525.15,3543.76
+Elliot Clark,Meat & Seafood Specialist,Elliot.Clark@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Meat & Seafood,892,880,94437.86,7869.82
+Rowan Garcia,Meat & Seafood Specialist,Rowan.Garcia@FreshPathFoods.com,1007,Store Operations,Fresh Foods,Meat & Seafood,893,880,102811.72,8567.64
+Robin Johnson,Night Ops Lead,Robin.Johnson@FreshPathFoods.com,1007,Store Operations,Night Operations,"",894,834,65102.75,5425.23
+Hunter Brown,Overnight Stocker,Hunter.Brown@FreshPathFoods.com,1007,Store Operations,Night Operations,Overnight Stockers,895,894,38322.52,3193.54
+Casey Williams,Overnight Stocker,Casey.Williams@FreshPathFoods.com,1007,Store Operations,Night Operations,Overnight Stockers,897,894,43232.63,3602.72
+Jordan Thomas,Receiving Clerk,Jordan.Thomas@FreshPathFoods.com,1007,Store Operations,Night Operations,Receiving Clerks,898,894,43074.90,3589.58
+Quinn Johnson,Receiving Clerk,Quinn.Johnson@FreshPathFoods.com,1007,Store Operations,Night Operations,Receiving Clerks,899,894,43476.11,3623.01
+Drew Thomas,Store Manager,Drew.Thomas@FreshPathFoods.com,1008,Store Operations,Store Leadership,"",900,,127691.72,10640.98
+Cameron Walker,Assistant Manager,Cameron.Walker@FreshPathFoods.com,1008,Store Operations,Store Leadership,"",901,900,87067.37,7255.61
+Avery Torres,Assistant Manager,Avery.Torres@FreshPathFoods.com,1008,Store Operations,Store Leadership,"",902,900,86271.51,7189.29
+Parker Robinson,Front-End Lead,Parker.Robinson@FreshPathFoods.com,1008,Store Operations,Front-End,"",903,901,75035.42,6252.95
+Sydney Hill,Cashier / Self-Checkout,Sydney.Hill@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,905,903,36477.42,3039.78
+Corey Davis,Cashier / Self-Checkout,Corey.Davis@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,906,903,38976.85,3248.07
+Sydney Martin,Cashier / Self-Checkout,Sydney.Martin@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,907,903,42425.84,3535.49
+Jamie Nguyen,Cashier / Self-Checkout,Jamie.Nguyen@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,908,903,47698.02,3974.83
+Jordan Martin,Cashier / Self-Checkout,Jordan.Martin@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,909,903,42577.49,3548.12
+Lane Harris,Cashier / Self-Checkout,Lane.Harris@FreshPathFoods.com,1008,Store Operations,Front-End,Cashiers & Self-Check,910,903,46220.52,3851.71
+Adrian Gonzalez,Float Associate (Part-Time),Adrian.Gonzalez@FreshPathFoods.com,1008,Store Operations,Front-End,Float Associates,911,903,37084.40,3090.37
+Casey Nguyen,Float Associate (Part-Time),Casey.Nguyen@FreshPathFoods.com,1008,Store Operations,Front-End,Float Associates,912,903,38786.21,3232.18
+Kai Hill,Float Associate (Part-Time),Kai.Hill@FreshPathFoods.com,1008,Store Operations,Front-End,Float Associates,914,903,37471.01,3122.58
+Avery Torres,Float Associate (Part-Time),Avery.Torres@FreshPathFoods.com,1008,Store Operations,Front-End,Float Associates,915,903,40270.34,3355.86
+Taylor Thompson,Customer Service Associate,Taylor.Thompson@FreshPathFoods.com,1008,Store Operations,Front-End,Customer Service,916,903,38972.99,3247.75
+Hunter Ramirez,Customer Service Associate,Hunter.Ramirez@FreshPathFoods.com,1008,Store Operations,Front-End,Customer Service,917,903,40247.93,3353.99
+Jesse Jones,Customer Service Associate,Jesse.Jones@FreshPathFoods.com,1008,Store Operations,Front-End,Customer Service,918,903,45624.86,3802.07
+Sam Perez,Customer Service Associate,Sam.Perez@FreshPathFoods.com,1008,Store Operations,Front-End,Customer Service,919,903,40517.71,3376.48
+Alex Clark,Center Store Lead,Alex.Clark@FreshPathFoods.com,1008,Store Operations,Center Store,"",920,901,68881.58,5740.13
+Charlie Miller,Grocery Stocker,Charlie.Miller@FreshPathFoods.com,1008,Store Operations,Center Store,Grocery Stockers,921,920,36498.98,3041.58
+Kendall White,Grocery Stocker,Kendall.White@FreshPathFoods.com,1008,Store Operations,Center Store,Grocery Stockers,922,920,47075.27,3922.94
+Kendall Lopez,Grocery Stocker,Kendall.Lopez@FreshPathFoods.com,1008,Store Operations,Center Store,Grocery Stockers,924,920,44728.01,3727.33
+Jess Moore,Backroom Associate,Jess.Moore@FreshPathFoods.com,1008,Store Operations,Center Store,Backroom,925,920,45880.84,3823.40
+Hunter Walker,Backroom Associate,Hunter.Walker@FreshPathFoods.com,1008,Store Operations,Center Store,Backroom,926,920,38144.91,3178.74
+Shawn Ramirez,Online Order Picker,Shawn.Ramirez@FreshPathFoods.com,1008,Store Operations,Center Store,Online Fulfillment,927,920,48270.12,4022.51
+Shane Moore,Online Order Picker,Shane.Moore@FreshPathFoods.com,1008,Store Operations,Center Store,Online Fulfillment,928,920,44243.36,3686.95
+Emery Thomas,Fresh Foods Lead,Emery.Thomas@FreshPathFoods.com,1008,Store Operations,Fresh Foods,"",929,901,65718.13,5476.51
+Riley Moore,Fresh Associate,Riley.Moore@FreshPathFoods.com,1008,Store Operations,Fresh Foods,Fresh Associates,930,929,37735.03,3144.59
+Shawn Torres,Fresh Associate,Shawn.Torres@FreshPathFoods.com,1008,Store Operations,Fresh Foods,Fresh Associates,932,929,46326.02,3860.50
+Skyler Perez,Fresh Associate,Skyler.Perez@FreshPathFoods.com,1008,Store Operations,Fresh Foods,Fresh Associates,933,929,38120.37,3176.70
+Jordan Young,Produce / Bakery Specialist,Jordan.Young@FreshPathFoods.com,1008,Store Operations,Fresh Foods,Produce & Bakery,934,929,83508.43,6959.04
+Emery Lopez,Produce / Bakery Specialist,Emery.Lopez@FreshPathFoods.com,1008,Store Operations,Fresh Foods,Produce & Bakery,935,929,102386.97,8532.25
+Charlie Wilson,Store Manager,Charlie.Wilson@FreshPathFoods.com,1009,Store Operations,Store Leadership,"",936,,116305.49,9692.12
+Ryan Taylor,Assistant Manager,Ryan.Taylor@FreshPathFoods.com,1009,Store Operations,Store Leadership,"",937,936,82973.53,6914.46
+Dakota Moore,Assistant Manager,Dakota.Moore@FreshPathFoods.com,1009,Store Operations,Store Leadership,"",938,936,73236.03,6103.00
+Corey Moore,Front-End Lead,Corey.Moore@FreshPathFoods.com,1009,Store Operations,Front-End,"",939,937,72911.91,6075.99
+Jess Gonzalez,Cashier / Self-Checkout,Jess.Gonzalez@FreshPathFoods.com,1009,Store Operations,Front-End,Cashiers & Self-Check,941,939,38168.94,3180.75
+Riley Thomas,Cashier / Self-Checkout,Riley.Thomas@FreshPathFoods.com,1009,Store Operations,Front-End,Cashiers & Self-Check,942,939,44490.16,3707.51
+Payton Thomas,Cashier / Self-Checkout,Payton.Thomas@FreshPathFoods.com,1009,Store Operations,Front-End,Cashiers & Self-Check,944,939,39659.01,3304.92
+Micah Johnson,Cashier / Self-Checkout,Micah.Johnson@FreshPathFoods.com,1009,Store Operations,Front-End,Cashiers & Self-Check,946,939,45110.02,3759.17
+Riley Jackson,Cashier / Self-Checkout,Riley.Jackson@FreshPathFoods.com,1009,Store Operations,Front-End,Cashiers & Self-Check,947,939,43122.59,3593.55
+Reese Sanchez,Float Associate (Part-Time),Reese.Sanchez@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,948,939,47651.42,3970.95
+Blake Martin,Float Associate (Part-Time),Blake.Martin@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,949,939,46426.14,3868.84
+Shane White,Float Associate (Part-Time),Shane.White@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,950,939,35874.46,2989.54
+Robin Scott,Float Associate (Part-Time),Robin.Scott@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,951,939,49976.32,4164.69
+Jess Thompson,Float Associate (Part-Time),Jess.Thompson@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,952,939,46286.04,3857.17
+Kendall Scott,Float Associate (Part-Time),Kendall.Scott@FreshPathFoods.com,1009,Store Operations,Front-End,Float Associates,953,939,47958.55,3996.55
+Shawn Moore,Customer Service Associate,Shawn.Moore@FreshPathFoods.com,1009,Store Operations,Front-End,Customer Service,955,939,47844.28,3987.02
+Kai Taylor,Customer Service Associate,Kai.Taylor@FreshPathFoods.com,1009,Store Operations,Front-End,Customer Service,956,939,36685.74,3057.14
+Reese Davis,Customer Service Associate,Reese.Davis@FreshPathFoods.com,1009,Store Operations,Front-End,Customer Service,957,939,40216.07,3351.34
+Quinn Lee,Center Store Lead,Quinn.Lee@FreshPathFoods.com,1009,Store Operations,Center Store,"",958,937,76910.52,6409.21
+Avery Wright,Grocery Stocker,Avery.Wright@FreshPathFoods.com,1009,Store Operations,Center Store,Grocery Stockers,959,958,38024.83,3168.74
+Logan Gonzalez,Grocery Stocker,Logan.Gonzalez@FreshPathFoods.com,1009,Store Operations,Center Store,Grocery Stockers,960,958,36173.63,3014.47
+Parker Walker,Grocery Stocker,Parker.Walker@FreshPathFoods.com,1009,Store Operations,Center Store,Grocery Stockers,961,958,46821.78,3901.82
+Elliot Nguyen,Grocery Stocker,Elliot.Nguyen@FreshPathFoods.com,1009,Store Operations,Center Store,Grocery Stockers,962,958,47532.29,3961.02
+Jess Hill,Backroom Associate,Jess.Hill@FreshPathFoods.com,1009,Store Operations,Center Store,Backroom,963,958,37439.78,3119.98
+Quinn Jackson,Online Order Picker,Quinn.Jackson@FreshPathFoods.com,1009,Store Operations,Center Store,Online Fulfillment,965,958,45301.52,3775.13
+Reese White,Online Order Picker,Reese.White@FreshPathFoods.com,1009,Store Operations,Center Store,Online Fulfillment,966,958,42801.24,3566.77
+Logan Martin,Online Order Picker,Logan.Martin@FreshPathFoods.com,1009,Store Operations,Center Store,Online Fulfillment,967,958,47453.75,3954.48
+Alex Wright,Online Order Picker,Alex.Wright@FreshPathFoods.com,1009,Store Operations,Center Store,Online Fulfillment,968,958,41288.74,3440.73
+Cameron Moore,Fresh Foods Lead,Cameron.Moore@FreshPathFoods.com,1009,Store Operations,Fresh Foods,"",969,937,59849.85,4987.49
+Taylor Brown,Fresh Associate,Taylor.Brown@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Fresh Associates,970,969,39272.79,3272.73
+Cameron Young,Fresh Associate,Cameron.Young@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Fresh Associates,972,969,42969.96,3580.83
+Jamie Smith,Fresh Associate,Jamie.Smith@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Fresh Associates,973,969,47083.71,3923.64
+Lane Jackson,Fresh Associate,Lane.Jackson@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Fresh Associates,974,969,46870.29,3905.86
+Robin Walker,Produce / Bakery Specialist,Robin.Walker@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Produce & Bakery,975,969,93254.66,7771.22
+Micah Perez,Produce / Bakery Specialist,Micah.Perez@FreshPathFoods.com,1009,Store Operations,Fresh Foods,Produce & Bakery,976,969,101231.42,8435.95
+Logan Brown,Store Manager,Logan.Brown@FreshPathFoods.com,1010,Store Operations,Store Leadership,"",977,,93629.81,7802.48
+Rowan Walker,Assistant Manager,Rowan.Walker@FreshPathFoods.com,1010,Store Operations,Store Leadership,"",978,977,61501.94,5125.16
+Avery Jones,Front-End Lead,Avery.Jones@FreshPathFoods.com,1010,Store Operations,Front-End,"",979,978,76840.85,6403.40
+Adrian Young,Cashier,Adrian.Young@FreshPathFoods.com,1010,Store Operations,Front-End,Cashiers,980,979,36133.32,3011.11
+Morgan Martinez,Cashier,Morgan.Martinez@FreshPathFoods.com,1010,Store Operations,Front-End,Cashiers,982,979,45429.78,3785.82
+Drew Torres,Cashier,Drew.Torres@FreshPathFoods.com,1010,Store Operations,Front-End,Cashiers,983,979,41141.72,3428.48
+Kai Garcia,Float Associate (Part-Time),Kai.Garcia@FreshPathFoods.com,1010,Store Operations,Front-End,Float Associates,984,979,48144.71,4012.06
+Blake Davis,Float Associate (Part-Time),Blake.Davis@FreshPathFoods.com,1010,Store Operations,Front-End,Float Associates,985,979,39469.70,3289.14
+Payton Clark,Float Associate (Part-Time),Payton.Clark@FreshPathFoods.com,1010,Store Operations,Front-End,Float Associates,986,979,35178.07,2931.51
+Reese King,Customer Service Associate,Reese.King@FreshPathFoods.com,1010,Store Operations,Front-End,Customer Service,988,979,43671.13,3639.26
+Skyler Lewis,Center Store Lead,Skyler.Lewis@FreshPathFoods.com,1010,Store Operations,Center Store,"",989,978,64398.46,5366.54
+Micah Martin,Grocery Stocker,Micah.Martin@FreshPathFoods.com,1010,Store Operations,Center Store,Grocery Stockers,990,989,43023.09,3585.26
+Shane Ramirez,Grocery Stocker,Shane.Ramirez@FreshPathFoods.com,1010,Store Operations,Center Store,Grocery Stockers,991,989,48148.97,4012.41
+Kai Torres,Grocery Stocker,Kai.Torres@FreshPathFoods.com,1010,Store Operations,Center Store,Grocery Stockers,992,989,48687.28,4057.27
+Morgan Flores,Online Order Picker,Morgan.Flores@FreshPathFoods.com,1010,Store Operations,Center Store,Online Fulfillment,993,989,38989.61,3249.13
+Jamie Wilson,Online Order Picker,Jamie.Wilson@FreshPathFoods.com,1010,Store Operations,Center Store,Online Fulfillment,994,989,41932.11,3494.34
+Parker Taylor,Fresh Foods Lead,Parker.Taylor@FreshPathFoods.com,1010,Store Operations,Fresh Foods,"",995,978,68728.60,5727.38
+Sam Jones,Customer Service Associate,Sam.Jones@FreshPathFoods.com,2197,Store Operations,Front-End,Customer Service,47120,47098,47309.25,3942.44
+Blake Lopez,Fresh Associate,Blake.Lopez@FreshPathFoods.com,1010,Store Operations,Fresh Foods,Fresh Associates,997,995,49979.26,4164.94
+Payton Jones,Fresh Associate,Payton.Jones@FreshPathFoods.com,1010,Store Operations,Fresh Foods,Fresh Associates,998,995,38531.11,3210.93
+Sydney Smith,Store Manager,Sydney.Smith@FreshPathFoods.com,1011,Store Operations,Store Leadership,"",999,,117714.09,9809.51
+Devin Lewis,Assistant Manager,Devin.Lewis@FreshPathFoods.com,1011,Store Operations,Store Leadership,"",1000,999,71340.93,5945.08
+Corey Walker,Assistant Manager,Corey.Walker@FreshPathFoods.com,1011,Store Operations,Store Leadership,"",1001,999,60243.25,5020.27
+Reese Jackson,Front-End Manager,Reese.Jackson@FreshPathFoods.com,1011,Store Operations,Front-End,"",1003,1000,137633.96,11469.50
+Hayden Robinson,Cashier / Self-Checkout,Hayden.Robinson@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1004,1003,42325.02,3527.08
+Casey Anderson,Cashier / Self-Checkout,Casey.Anderson@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1005,1003,35338.55,2944.88
+Rowan Nguyen,Cashier / Self-Checkout,Rowan.Nguyen@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1006,1003,45303.91,3775.33
+Quinn Ramirez,Cashier / Self-Checkout,Quinn.Ramirez@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1007,1003,39410.05,3284.17
+Avery Wright,Cashier / Self-Checkout,Avery.Wright@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1008,1003,43398.40,3616.53
+Elliot Martinez,Cashier / Self-Checkout,Elliot.Martinez@FreshPathFoods.com,1011,Store Operations,Front-End,Cashiers & Self-Check,1010,1003,37507.01,3125.58
